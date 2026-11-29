@@ -13,7 +13,10 @@ B = lambda s: F('inter-400.ttf', s)
 K = lambda s: F('inter-600.ttf', s)
 S = lambda s: F('serif-700.ttf', s)
 NAVY = (20, 38, 56); CREAM = (247, 242, 232); TERRA = (174, 81, 69); INK = (23, 33, 43); GREY = (89, 103, 117)
-W, H, L = 1080, 1350, 90
+VERT = os.environ.get('FORMATO') == '916'   # TikTok: 1080x1920 nativo
+W, H, L = 1080, (1380 if VERT else 1350), 90
+R = 150 if VERT else 90   # in verticale si lascia libera la colonna dei pulsanti di TikTok
+TW = W - L - R           # larghezza utile del testo
 MESI = 'gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split()
 GIORNI = 'lunedì martedì mercoledì giovedì venerdì sabato domenica'.split()
 
@@ -42,25 +45,31 @@ def base(n, tot=3):
             x, y = W - 30 - gx * 24, H - 140 - gy * 24
             r = max(0, 9 - (gx + gy) * 0.32)
             if r > .6: d.ellipse([x - r, y - r, x + r, y + r], fill=(174, 81, 69, 40))
+    tw = None
     lg = LOGO.resize((280, int(280 * LOGO.height / LOGO.width)), Image.LANCZOS); im.paste(lg, (L, 92), lg)
     f = K(26); t = "L'ARTICOLO"; tw = d.textlength(t, font=f)
-    d.rounded_rectangle([W - L - tw - 36, 96, W - L, 146], radius=25, fill=NAVY); d.text((W - L - tw - 18, 105), t, font=f, fill=CREAM)
-    d.line([(L, 196), (W - L, 196)], fill=INK, width=4); d.line([(L, 206), (W - L, 206)], fill=INK, width=1)
-    d.line([(L, H - 112), (W - L, H - 112)], fill=INK + (70,), width=2); d.rectangle([L, H - 113, L + 60, H - 110], fill=TERRA)
+    tw = d.textlength(t, font=f); d.rounded_rectangle([W - R - tw - 36, 96, W - R, 146], radius=25, fill=NAVY); d.text((W - R - tw - 18, 105), t, font=f, fill=CREAM)
+    d.line([(L, 196), (W - R, 196)], fill=INK, width=4); d.line([(L, 206), (W - R, 206)], fill=INK, width=1)
+    d.line([(L, H - 112), (W - R, H - 112)], fill=INK + (70,), width=2); d.rectangle([L, H - 113, L + 60, H - 110], fill=TERRA)
     d.text((L, H - 90), 'calcioallday.it/news', font=K(28), fill=INK)
-    s = f'{n}/{tot}'; d.text((W - L - d.textlength(s, font=K(26)), H - 88), s, font=K(26), fill=TERRA)
+    s = f'{n}/{tot}'; d.text((W - R - d.textlength(s, font=K(26)), H - 88), s, font=K(26), fill=TERRA)
     return im, d
 
 def texture(d, y0, y1):
     rnd = random.Random(7)
     if y1 - y0 < 80: return
-    for x0, x1 in [(L, 330), (380, 640), (670, 990)]:
+    for x0, x1 in ([(L, 330), (380, 640), (670, 990)] if not VERT else [(L, 300), (350, 590), (640, W - R)]):
         y = y0
         while y < y1:
             ln = x1 - x0 if rnd.random() > .15 else int((x1 - x0) * rnd.uniform(.4, .8))
             d.rectangle([x0, y, x0 + ln, y + 7], fill=(23, 33, 43, 14)); y += 22
             if rnd.random() < .07: y += 26
-    for x in (355, 655): d.line([(x, y0), (x, y1)], fill=(23, 33, 43, 18), width=2)
+    for x in ((355, 655) if not VERT else (325, 615)): d.line([(x, y0), (x, y1)], fill=(23, 33, 43, 18), width=2)
+
+def save(im, path):
+    if VERT:
+        full = Image.new('RGB', (W, 1920), CREAM); full.paste(im, (0, 130)); im = full
+    im.save(path, quality=92)
 
 def button(d, text):
     f = T(50); w = d.textlength(text, font=f)
@@ -71,15 +80,15 @@ im, d = base(1)
 d.text((L, 236), f"{art['category'].upper()} · {when}", font=K(28), fill=TERRA)
 size = 92
 while True:
-    lines = wrap(d, art['title'], S(size), W - 2 * L)
+    lines = wrap(d, art['title'], S(size), TW)
     if len(lines) <= 5 or size <= 64: break
     size -= 4
 y = 300
 for ln in lines: d.text((L, y), ln, font=S(size), fill=INK); y += int(size * 1.13)
 y += 30; d.line([(L, y), (L + 120, y)], fill=TERRA, width=6); y += 40
-for ln in wrap(d, art['summary'], B(40), W - 2 * L): d.text((L, y), ln, font=B(40), fill=GREY); y += 58
+for ln in wrap(d, art['summary'], B(40), TW): d.text((L, y), ln, font=B(40), fill=GREY); y += 58
 texture(d, y + 40, H - 300); button(d, 'LEGGI TUTTO SUL SITO')
-im.save(f'{out}/articolo-1.jpg', quality=92)
+save(im, f'{out}/articolo-1.jpg')
 
 # 2 i capitoli dell'articolo
 im, d = base(2)
@@ -88,11 +97,11 @@ y = 300
 for i, h in enumerate(heads):
     d.text((L, y - 6), str(i + 1), font=S(110), fill=TERRA)
     yy = y
-    for ln in wrap(d, h, S(56), W - 2 * L - 110): d.text((L + 110, yy), ln, font=S(56), fill=INK); yy += 66
+    for ln in wrap(d, h, S(56), TW - 110): d.text((L + 110, yy), ln, font=S(56), fill=INK); yy += 66
     y = max(y + 130, yy + 40)
     if i < len(heads) - 1: d.line([(L, y - 24), (W - L, y - 24)], fill=(23, 33, 43, 40), width=2)
 texture(d, y + 20, H - 300); button(d, 'CONTINUA SUL SITO')
-im.save(f'{out}/articolo-2.jpg', quality=92)
+save(im, f'{out}/articolo-2.jpg')
 
 # 3 invito
 im, d = base(3)
@@ -101,10 +110,10 @@ y = 300
 for ln in ['Un articolo', 'nuovo ogni giorno', 'su calcioallday.it']:
     d.text((L, y), ln, font=S(96), fill=INK); y += 112
 y += 30; d.line([(L, y), (L + 120, y)], fill=TERRA, width=6); y += 40
-for ln in wrap(d, "Risultati, pagelle, classifiche e l'articolo di oggi, tutto sul sito. Iscriviti alla newsletter del venerdì per non perderne uno.", B(40), W - 2 * L):
+for ln in wrap(d, "Risultati, pagelle, classifiche e l'articolo di oggi, tutto sul sito. Iscriviti alla newsletter del venerdì per non perderne uno.", B(40), TW):
     d.text((L, y), ln, font=B(40), fill=GREY); y += 58
 texture(d, y + 40, H - 300); button(d, 'CALCIOALLDAY.IT')
-im.save(f'{out}/articolo-3.jpg', quality=92)
+save(im, f'{out}/articolo-3.jpg')
 
 import re
 first = next(b['text'] for b in art['body'] if b['type'] == 'p')
