@@ -1,6 +1,6 @@
 # Regole per l'aggiornamento automatico del sito
 
-Sito: https://carloalbertogioja.com (Netlify, progetto starlit-sfogliatella-201c65), HTML statico bilingue IT/EN.
+Sito: https://carloalbertogioja.com (GitHub Pages dal ramo `main`: ciò che è su main è pubblicato), HTML statico bilingue IT/EN.
 
 ## Cosa aggiornare
 - **index.html**
@@ -16,4 +16,6 @@ Sito: https://carloalbertogioja.com (Netlify, progetto starlit-sfogliatella-201c
 - NON inserire eventi in cui Carlo canta solo come artista del coro (es. Carmina Burana 2026).
 - Mai compensi, IBAN, dati personali, indirizzi privati.
 - Scarta omonimi e notizie non pertinenti.
-- Lavorare su un branch `bozza-AAAA-MM-GG` e aprire una Pull Request: Netlify genera l'anteprima. Mai pubblicare su `main` senza l'ok di Carlo.
+- Lavorare su un branch `bozza-AAAA-MM-GG` e aprire una Pull Request. Anteprima per Carlo: https://raw.githack.com/viviamolarte-ai/sito-carloalbertogioja/<ramo>/index.html. Mai fare merge su `main` senza l'ok di Carlo.
+- Ogni nuovo articolo su Carlo va come prima scheda in `<section id="press">` di index.html.
+- Non togliere i file `CNAME` e `.nojekyll`.
