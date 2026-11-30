@@ -107,8 +107,11 @@ save(im, f'{out}/articolo-2.jpg')
 im, d = base(3)
 d.text((L, 236), 'OGNI MATTINA ALLE 7', font=K(28), fill=TERRA)
 y = 300
-for ln in ['Un articolo', 'nuovo ogni giorno', 'su calcioallday.it']:
-    d.text((L, y), ln, font=S(96), fill=INK); y += 112
+INV = ['Un articolo', 'nuovo ogni giorno', 'su calcioallday.it']
+sz = 96   # riduce il corpo se una riga supera la larghezza utile (in 9:16 sforava x=930)
+while sz > 60 and max(d.textlength(ln, font=S(sz)) for ln in INV) > TW: sz -= 2
+for ln in INV:
+    d.text((L, y), ln, font=S(sz), fill=INK); y += round(sz * 112 / 96)
 y += 30; d.line([(L, y), (L + 120, y)], fill=TERRA, width=6); y += 40
 for ln in wrap(d, "Risultati, pagelle, classifiche e l'articolo di oggi, tutto sul sito. Iscriviti alla newsletter del venerdì per non perderne uno.", B(40), TW):
     d.text((L, y), ln, font=B(40), fill=GREY); y += 58
