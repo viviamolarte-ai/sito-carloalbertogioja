@@ -1,0 +1,123 @@
+{
+ "cover_kicker": "SERIE A · 13ª GIORNATA, DOMENICA E LUNEDÌ",
+ "cover_title": [
+  "LA JUVE CROLLA,",
+  "IL MILAN SALE."
+ ],
+ "row_h": 106,
+ "row_font": 52,
+ "row_score": 64,
+ "results": [
+  [
+   "Udinese",
+   1,
+   0,
+   "Fiorentina"
+  ],
+  [
+   "Sassuolo",
+   0,
+   0,
+   "Napoli"
+  ],
+  [
+   "Roma",
+   4,
+   0,
+   "Monza"
+  ],
+  [
+   "Como",
+   3,
+   0,
+   "Juventus"
+  ],
+  [
+   "Lecce",
+   1,
+   2,
+   "Atalanta"
+  ],
+  [
+   "Cagliari",
+   0,
+   1,
+   "Milan"
+  ]
+ ],
+ "highlight": 3,
+ "stories": [
+  {
+   "kicker": "COMO–JUVENTUS",
+   "title": [
+    "DOPPIO",
+    "DOUVIKAS,",
+    "JUVE A -8."
+   ],
+   "score": "3–0",
+   "teams": "Como–Juventus",
+   "body": "Kolo Muani espulso dopo pochi minuti, Nico Paz segna allo scadere del primo tempo. Nella ripresa Douvikas chiude i conti: terza vittoria di fila del Como sui bianconeri."
+  },
+  {
+   "kicker": "ROMA–MONZA",
+   "title": [
+    "SOULÉ TIENE",
+    "LA ROMA",
+    "A -2."
+   ],
+   "score": "4–0",
+   "teams": "Roma–Monza",
+   "body": "Malen apre e serve a Soulé il 2-0, poi l'argentino firma il 3-0 con un sinistro a giro. Castro chiude nel recupero, la Roma torna seconda."
+  },
+  {
+   "kicker": "CAGLIARI–MILAN",
+   "title": [
+    "RABIOT,",
+    "MILAN DI",
+    "NUOVO QUARTO."
+   ],
+   "score": "0–1",
+   "teams": "Cagliari–Milan",
+   "body": "Rinvio sbagliato di Caprile, pallonetto di Rabiot nei primi dieci minuti: basta per salire a 30, un punto sopra il Como. A Lecce l'Atalanta passa con Elmas e Krstović in due minuti."
+  }
+ ],
+ "table": [
+  [
+   1,
+   "Lazio",
+   35
+  ],
+  [
+   2,
+   "Roma",
+   33
+  ],
+  [
+   3,
+   "Inter",
+   32
+  ],
+  [
+   4,
+   "Milan",
+   30
+  ],
+  [
+   5,
+   "Como",
+   29
+  ]
+ ],
+ "table_note": "Dietro: Frosinone sesto a 23, Juventus settima a 21. In coda: Monza e Lecce 10, Fiorentina, Udinese e Sassuolo 9, Parma 8, Venezia 7.",
+ "cta_title": [
+  "VENERDÌ",
+  "RIPARTE",
+  "LA SERIE A."
+ ],
+ "cta_body": "Si comincia al Dall'Ara con Bologna–Roma. Pagelle, tabellini e classifica della 13ª giornata su calcioallday.it",
+ "box": [
+  "Milan 30, Como 29",
+  "Chi resterà fuori dalle prime quattro?"
+ ],
+ "cta_big": "20:45"
+}
