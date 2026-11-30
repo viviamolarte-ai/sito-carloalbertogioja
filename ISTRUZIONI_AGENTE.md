@@ -19,3 +19,12 @@ Sito: https://carloalbertogioja.com (GitHub Pages dal ramo `main`: ciò che è s
 - Lavorare su un branch `bozza-AAAA-MM-GG` e aprire una Pull Request. Anteprima per Carlo: https://raw.githack.com/viviamolarte-ai/sito-carloalbertogioja/<ramo>/index.html. Mai fare merge su `main` senza l'ok di Carlo.
 - Ogni nuovo articolo su Carlo va come prima scheda in `<section id="press">` di index.html.
 - Non togliere i file `CNAME` e `.nojekyll`.
+
+## Pubblicazione (dal 30/11/2026)
+- Hosting: GitHub Pages, ramo `main`, cartella `/ (root)`, dominio personalizzato `carloalbertogioja.com` con HTTPS obbligatorio. Netlify non pubblica più il sito.
+- DNS su Porkbun: 4 record A verso GitHub (185.199.108.153, .109.153, .110.153, .111.153) e CNAME `www` → `viviamolarte-ai.github.io`. Non toccare i record MX e TXT (posta).
+- Dopo il merge su `main` il sito si aggiorna in 1-2 minuti: verificare sempre https://carloalbertogioja.com.
+
+## Avvisi a Carlo (richiesta del 30/11/2026)
+- Ogni volta che trovi novità da inserire (nuovi eventi, articoli per la Rassegna stampa, ruoli, premi), avvisa subito Carlo con una notifica push: cosa hai trovato, cosa proponi di cambiare, link all'anteprima e alla Pull Request.
+- Se non c'è nulla da inserire, non mandare notifiche.
