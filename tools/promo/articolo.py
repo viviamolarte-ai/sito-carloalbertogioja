@@ -107,7 +107,7 @@ save(im, f'{out}/articolo-2.jpg')
 im, d = base(3)
 d.text((L, 236), 'OGNI MATTINA ALLE 7', font=K(28), fill=TERRA)
 y = 300
-INV = ['Un articolo', 'nuovo ogni giorno', 'su calcioallday.it']
+INV = ['Trovi tutto', 'sul sito:', 'calcioallday.it'] if VERT else ['Un articolo', 'nuovo ogni giorno', 'su calcioallday.it']   # TikTok: link non cliccabili, si rimanda al sito e al link in bio
 sz = 96   # riduce il corpo se una riga supera la larghezza utile (in 9:16 sforava x=930)
 while sz > 60 and max(d.textlength(ln, font=S(sz)) for ln in INV) > TW: sz -= 2
 for ln in INV:
@@ -115,7 +115,7 @@ for ln in INV:
 y += 30; d.line([(L, y), (L + 120, y)], fill=TERRA, width=6); y += 40
 for ln in wrap(d, "Risultati, pagelle, classifiche e l'articolo di oggi, tutto sul sito. Iscriviti alla newsletter del venerdì per non perderne uno.", B(40), TW):
     d.text((L, y), ln, font=B(40), fill=GREY); y += 58
-texture(d, y + 40, H - 300); button(d, 'CALCIOALLDAY.IT')
+texture(d, y + 40, H - 300); button(d, 'LINK IN BIO' if VERT else 'CALCIOALLDAY.IT')
 save(im, f'{out}/articolo-3.jpg')
 
 import re
@@ -128,7 +128,7 @@ utm = lambda src, med: f"https://www.calcioallday.it/news/{art['slug']}?utm_sour
 tags = '#SerieA #CalcioAllDay'
 json.dump(dict(
     slug=art['slug'], title=art['title'],
-    tiktok=dict(title=art['title'][:90], text=f"{lead} Articolo completo su calcioallday.it {tags}"),
+    tiktok=dict(title=art['title'][:90], text=f"{lead} Trovi l'articolo completo sul sito: link in bio. {tags}"),
     instagram=f"{art['title']}\n\n{lead}\n\nL'articolo completo su calcioallday.it (link in bio).\n\n{tags}",
     facebook=f"{art['title']}\n\n{lead}\n\nLeggi l'articolo: {utm('facebook', 'post')}\n\n{tags}",
     links=dict(facebook=utm('facebook', 'post'))), open(f'{out}/post.json', 'w'), ensure_ascii=False, indent=1)
