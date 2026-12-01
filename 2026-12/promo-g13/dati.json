@@ -1,0 +1,487 @@
+{
+ "round": 13,
+ "module": "3-4-3",
+ "top11": [
+  {
+   "name": "Filip Stankovic",
+   "team": "Venezia",
+   "role": "P",
+   "vote": 7.5
+  },
+  {
+   "name": "Anthony Oyono",
+   "team": "Frosinone",
+   "role": "D",
+   "vote": 7.0
+  },
+  {
+   "name": "Giorgio Scalvini",
+   "team": "Atalanta",
+   "role": "D",
+   "vote": 7.0
+  },
+  {
+   "name": "Hassane Kamara",
+   "team": "Udinese",
+   "role": "D",
+   "vote": 7.0
+  },
+  {
+   "name": "Nico Paz",
+   "team": "Como",
+   "role": "C",
+   "vote": 8.0
+  },
+  {
+   "name": "Nicola Zalewski",
+   "team": "Atalanta",
+   "role": "C",
+   "vote": 7.5
+  },
+  {
+   "name": "Adrien Rabiot",
+   "team": "Milan",
+   "role": "C",
+   "vote": 7.0
+  },
+  {
+   "name": "Andy Diouf",
+   "team": "Inter",
+   "role": "C",
+   "vote": 7.0
+  },
+  {
+   "name": "Tomás Bobcek",
+   "team": "Frosinone",
+   "role": "A",
+   "vote": 8.0
+  },
+  {
+   "name": "Matías Soulé",
+   "team": "Roma",
+   "role": "A",
+   "vote": 8.0
+  },
+  {
+   "name": "Anastasios Douvikas",
+   "team": "Como",
+   "role": "A",
+   "vote": 7.5
+  }
+ ],
+ "stars": [
+  {
+   "name": "Tomás Bobcek",
+   "team": "Frosinone",
+   "vote": 8.0,
+   "fact": "Tripletta in Frosinone–Parma 3-0."
+  },
+  {
+   "name": "Matías Soulé",
+   "team": "Roma",
+   "vote": 8.0,
+   "fact": "Doppietta in Roma–Monza 4-0."
+  },
+  {
+   "name": "Nico Paz",
+   "team": "Como",
+   "vote": 8.0,
+   "fact": "Un gol in Como–Juventus 3-0."
+  }
+ ],
+ "best": {
+  "name": "Tomás Bobcek",
+  "team": "Frosinone",
+  "vote": 8.0,
+  "fact": "Tripletta in Frosinone–Parma 3-0."
+ },
+ "worst": {
+  "name": "Randal Kolo Muani",
+  "team": "Juventus",
+  "vote": 3.0,
+  "ties": 0,
+  "fact": "Un'espulsione in Como–Juventus 3-0."
+ },
+ "cards": [
+  {
+   "team": "Atalanta",
+   "slug": "atalanta",
+   "anchor": "pagelle-lecce-atalanta",
+   "votes": [
+    [
+     "Nicola Zalewski",
+     7.5
+    ],
+    [
+     "Eljif Elmas",
+     7.0
+    ],
+    [
+     "Giorgio Scalvini",
+     7.0
+    ]
+   ]
+  },
+  {
+   "team": "Bologna",
+   "slug": "bologna",
+   "anchor": "pagelle-venezia-fc-bologna",
+   "votes": [
+    [
+     "Łukasz Skorupski",
+     7.0
+    ],
+    [
+     "Arthur Theate",
+     6.5
+    ],
+    [
+     "Nicolò Casale",
+     6.5
+    ]
+   ]
+  },
+  {
+   "team": "Cagliari",
+   "slug": "cagliari",
+   "anchor": "pagelle-cagliari-milan",
+   "votes": [
+    [
+     "Adam Obert",
+     6.0
+    ],
+    [
+     "Alessandro Romano",
+     6.0
+    ],
+    [
+     "Daniel Maldini",
+     6.0
+    ]
+   ]
+  },
+  {
+   "team": "Como",
+   "slug": "como-1907",
+   "anchor": "pagelle-como-1907-juventus",
+   "votes": [
+    [
+     "Nico Paz",
+     8.0
+    ],
+    [
+     "Anastasios Douvikas",
+     7.5
+    ],
+    [
+     "Jacobo Ramón",
+     6.5
+    ]
+   ]
+  },
+  {
+   "team": "Fiorentina",
+   "slug": "fiorentina",
+   "anchor": "pagelle-udinese-fiorentina",
+   "votes": [
+    [
+     "David de Gea",
+     7.0
+    ],
+    [
+     "Arthur Atta",
+     6.0
+    ],
+    [
+     "Franco Mastantuono",
+     5.5
+    ]
+   ]
+  },
+  {
+   "team": "Frosinone",
+   "slug": "frosinone",
+   "anchor": "pagelle-frosinone-parma",
+   "votes": [
+    [
+     "Tomás Bobcek",
+     8.0
+    ],
+    [
+     "Anthony Oyono",
+     7.0
+    ],
+    [
+     "Farès Ghedjemis",
+     7.0
+    ]
+   ]
+  },
+  {
+   "team": "Genoa",
+   "slug": "genoa",
+   "anchor": "pagelle-inter-genoa",
+   "votes": [
+    [
+     "Junior Messias",
+     6.0
+    ],
+    [
+     "Milutin Osmajić",
+     6.0
+    ],
+    [
+     "Franz Ethan Meichtry",
+     6.0
+    ]
+   ]
+  },
+  {
+   "team": "Inter",
+   "slug": "inter",
+   "anchor": "pagelle-inter-genoa",
+   "votes": [
+    [
+     "Lautaro Martínez",
+     7.5
+    ],
+    [
+     "Marcus Thuram",
+     7.5
+    ],
+    [
+     "Andy Diouf",
+     7.0
+    ]
+   ]
+  },
+  {
+   "team": "Juventus",
+   "slug": "juventus",
+   "anchor": "pagelle-como-1907-juventus",
+   "votes": [
+    [
+     "Andrea Cambiaso",
+     6.0
+    ],
+    [
+     "Gleison Bremer",
+     5.5
+    ],
+    [
+     "Jhon Lucumí",
+     5.5
+    ]
+   ]
+  },
+  {
+   "team": "Lazio",
+   "slug": "lazio",
+   "anchor": "pagelle-torino-lazio",
+   "votes": [
+    [
+     "Christos Mandas",
+     7.0
+    ],
+    [
+     "Gustav Isaksen",
+     7.0
+    ],
+    [
+     "Mattia Zaccagni",
+     7.0
+    ]
+   ]
+  },
+  {
+   "team": "Lecce",
+   "slug": "lecce",
+   "anchor": "pagelle-lecce-atalanta",
+   "votes": [
+    [
+     "Medon Berisha",
+     7.0
+    ],
+    [
+     "Lassana Coulibaly",
+     6.5
+    ],
+    [
+     "Wladimiro Falcone",
+     6.5
+    ]
+   ]
+  },
+  {
+   "team": "Milan",
+   "slug": "milan",
+   "anchor": "pagelle-cagliari-milan",
+   "votes": [
+    [
+     "Adrien Rabiot",
+     7.0
+    ],
+    [
+     "Diego Moreira",
+     7.0
+    ],
+    [
+     "Mario Gila",
+     7.0
+    ]
+   ]
+  },
+  {
+   "team": "Monza",
+   "slug": "monza",
+   "anchor": "pagelle-roma-monza",
+   "votes": [
+    [
+     "Dany Mota",
+     6.0
+    ],
+    [
+     "Demba Thiam",
+     6.0
+    ],
+    [
+     "Exequiel Zeballos",
+     6.0
+    ]
+   ]
+  },
+  {
+   "team": "Napoli",
+   "slug": "napoli",
+   "anchor": "pagelle-sassuolo-napoli",
+   "votes": [
+    [
+     "Amir Rrahmani",
+     6.5
+    ],
+    [
+     "Noa Lang",
+     6.5
+    ],
+    [
+     "Sam Beukema",
+     6.5
+    ]
+   ]
+  },
+  {
+   "team": "Parma",
+   "slug": "parma",
+   "anchor": "pagelle-frosinone-parma",
+   "votes": [
+    [
+     "Abdoulaye N'Diaye",
+     6.0
+    ],
+    [
+     "Giovanni Daffara",
+     6.0
+    ],
+    [
+     "Matija Frigan",
+     6.0
+    ]
+   ]
+  },
+  {
+   "team": "Roma",
+   "slug": "roma",
+   "anchor": "pagelle-roma-monza",
+   "votes": [
+    [
+     "Matías Soulé",
+     8.0
+    ],
+    [
+     "Donyell Malen",
+     7.5
+    ],
+    [
+     "Evan Ndicka",
+     7.0
+    ]
+   ]
+  },
+  {
+   "team": "Sassuolo",
+   "slug": "sassuolo",
+   "anchor": "pagelle-sassuolo-napoli",
+   "votes": [
+    [
+     "Arijanet Murić",
+     6.5
+    ],
+    [
+     "Duje Ćaleta-Car",
+     6.5
+    ],
+    [
+     "Jay Idzes",
+     6.5
+    ]
+   ]
+  },
+  {
+   "team": "Torino",
+   "slug": "torino",
+   "anchor": "pagelle-torino-lazio",
+   "votes": [
+    [
+     "Ché Adams",
+     7.0
+    ],
+    [
+     "Lucas Perri",
+     6.5
+    ],
+    [
+     "Gvidas Gineitis",
+     6.0
+    ]
+   ]
+  },
+  {
+   "team": "Udinese",
+   "slug": "udinese",
+   "anchor": "pagelle-udinese-fiorentina",
+   "votes": [
+    [
+     "Hassane Kamara",
+     7.0
+    ],
+    [
+     "James Abankwah",
+     7.0
+    ],
+    [
+     "Nicolò Zaniolo",
+     7.0
+    ]
+   ]
+  },
+  {
+   "team": "Venezia",
+   "slug": "venezia-fc",
+   "anchor": "pagelle-venezia-fc-bologna",
+   "votes": [
+    [
+     "Filip Stankovic",
+     7.5
+    ],
+    [
+     "Matías Moreno",
+     6.5
+    ],
+    [
+     "Redouane Halhal",
+     6.5
+    ]
+   ]
+  }
+ ]
+}

@@ -111,6 +111,15 @@ def fact(r, short=False):
     head = (bits[0][0].upper() + bits[0][1:] + (', ' + ', '.join(bits[1:]) if len(bits) > 1 else '')) if bits else bits_txt
     return f"{head} {contro(r['opp'])}." if short else f"{head} in {score_line(r)}."
 
+# Fatti presi dagli articoli già pubblicati sul sito, quando manca il file degli eventi della giornata.
+# FATTI=<file.json> con {"Nome Cognome": {"goals": n, "pens": n, "assists": n, "red": n, "fonte": "slug articolo"}}
+if os.environ.get('FATTI'):
+    fx = json.load(open(os.environ['FATTI']))
+    for r in rows:
+        for k in ('goals', 'pens', 'assists', 'og', 'red'):
+            if r['name'] in fx and k in fx[r['name']]:
+                r[k] = fx[r['name']][k]
+
 best_key = lambda r: (-r['vote'], -(r['goals'] - r['pens']), -r['goals'], -r['assists'], r['bench'], r['name'])
 
 # ---------- Top 11: modulo con la somma di voti più alta ----------
