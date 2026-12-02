@@ -6,10 +6,13 @@ spec.json:
  "gancio":["Sei gol, tutti nel primo tempo.","Venerdì al Dall'Ara si rigioca."],
  "storia":{"titolo":"COM'ANDÒ","righe":[["5'","Autogol di Poli"],["10'","Dzeko"],...]},   (max 6 righe)
  "oggi":{"titolo":"E OGGI","anno":"2026","testo":["Venerdì 4 dicembre, 20:45.","Bologna–Roma, 14ª giornata."]},
- "chiusura":["Le storie del calcio","di ieri e di oggi"]}
+ "chiusura":["Le storie del calcio","di ieri e di oggi"],
+ "foto":{"file":"percorso/immagine.jpg","credito":"Foto: Nome Autore, CC BY-SA 4.0, via Wikimedia Commons"}}   (facoltativa)
+FOTO: solo immagini con licenza libera verificata (pubblico dominio, CC0, CC BY, CC BY-SA), con autore e licenza nel credito.
+Mai foto di agenzie (Getty, LaPresse, ANSA...), mai foto generate con l'AI su persone o partite reali.
 Ogni fatto confermato da due fonti; niente stemmi, foto o loghi dei club."""
 import os, sys, json
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__)); PROMO = os.path.join(HERE, '..', 'promo')
 F = lambda n, s: ImageFont.truetype(os.path.join(PROMO, n), s)
 T = lambda s: F('barlow-condensed-800.ttf', s); I = lambda s: F('inter-400.ttf', s); IB = lambda s: F('inter-600.ttf', s)
@@ -51,13 +54,26 @@ def main(spec, out):
     s = json.load(open(spec)); os.makedirs(out, exist_ok=True); tot = 4
     # 1 copertina
     im, d = base()
-    d.text((L - 4, 150), s['anno'], font=T(380), fill=GHOST)
-    d.text((L, 540), s['data'], font=I(34), fill=SEP)
-    bx0, bx1, by = L, W - R, 620
-    d.rectangle([bx0, by, bx1, by + 380], outline=SEP, width=3)
+    foto = s.get('foto')
+    if foto and os.path.exists(foto.get('file', '')):
+        fw, fh = W - L - R, 400
+        ph = ImageOps.fit(Image.open(foto['file']).convert('L'), (fw, fh), method=Image.LANCZOS)
+        ph = ImageOps.colorize(ph, black=(30, 24, 18), white=SEP)
+        im.paste(ph, (L, 170)); d.rectangle([L, 170, L + fw, 170 + fh], outline=SEP, width=3)
+        cr = foto.get('credito', ''); cf = I(20)
+        while d.textlength(cr, font=cf) > fw and cf.size > 14: cf = I(cf.size - 1)
+        d.text((L, 580), cr, font=cf, fill=(150, 140, 120))
+        d.text((L, 620), s['anno'] + ' · ' + s['data'], font=I(34), fill=SEP)
+        bx0, bx1, by = L, W - R, 680
+    else:
+        d.text((L - 4, 150), s['anno'], font=T(380), fill=GHOST)
+        d.text((L, 540), s['data'], font=I(34), fill=SEP)
+        bx0, bx1, by = L, W - R, 620
+    bh = 330 if foto else 380; fs = 96 if foto else 110
+    d.rectangle([bx0, by, bx1, by + bh], outline=SEP, width=3)
     for k, (sq, g) in enumerate(((s['casa'], s['gol_casa']), (s['ospite'], s['gol_ospite']))):
-        t = f'{sq}  {g}'; f = fit(d, t, T(110), bx1 - bx0 - 60); ctext(d, by + 40 + k * 140, t, f, SEP, bx0, bx1)
-    y = 1060
+        t = f'{sq}  {g}'; f = fit(d, t, T(fs), bx1 - bx0 - 60); ctext(d, by + 35 + k * (bh // 2 - 20), t, f, SEP, bx0, bx1)
+    y = by + bh + 50
     for r in s['gancio'][:2]: d.text((L, y), r, font=I(38), fill=CREAM); y += 55
     foot(d, 1, tot); save(im, f'{out}/amarcord-1.jpg')
     # 2 storia
