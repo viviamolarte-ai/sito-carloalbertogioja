@@ -1,0 +1,127 @@
+{
+ "cover_kicker": "SERIE A · 14ª GIORNATA, DOMENICA E LUNEDÌ",
+ "cover_title": [
+  "LA LAZIO TIENE,",
+  "IL MILAN SALE."
+ ],
+ "row_h": 106,
+ "row_font": 52,
+ "row_score": 64,
+ "results": [
+  [
+   "Genoa",
+   2,
+   2,
+   "Torino"
+  ],
+  [
+   "Lazio",
+   2,
+   2,
+   "Atalanta"
+  ],
+  [
+   "Juventus",
+   4,
+   0,
+   "Udinese"
+  ],
+  [
+   "Milan",
+   1,
+   0,
+   "Parma"
+  ],
+  [
+   "Venezia",
+   2,
+   1,
+   "Sassuolo"
+  ],
+  [
+   "Fiorentina",
+   3,
+   1,
+   "Cagliari"
+  ]
+ ],
+ "highlight": 1,
+ "stories": [
+  {
+   "kicker": "LAZIO–ATALANTA",
+   "title": [
+    "IN DIECI,",
+    "LA LAZIO",
+    "NON CADE."
+   ],
+   "score": "2–2",
+   "teams": "Lazio–Atalanta",
+   "body": "Da 0-2 a 2-2 con Floriani Mussolini e il tacco di Zaccagni, poi in dieci per il rosso a Dele-Bashiru. Quattordici partite senza sconfitte: record del club."
+  },
+  {
+   "kicker": "MILAN–PARMA",
+   "title": [
+    "JASHARI",
+    "IN ROVESCIATA,",
+    "MILAN A 33."
+   ],
+   "score": "1–0",
+   "teams": "Milan–Parma",
+   "body": "Entrato dalla panchina, decide a sette minuti dalla fine: quinta vittoria di fila e aggancio a Roma e Inter. La Juventus ne fa quattro all'Udinese e sale a 24."
+  },
+  {
+   "kicker": "FIORENTINA–CAGLIARI",
+   "title": [
+    "PELLEGRINO",
+    "RIBALTA",
+    "IL CAGLIARI."
+   ],
+   "score": "3–1",
+   "teams": "Fiorentina–Cagliari",
+   "body": "Adopo porta avanti il Cagliari, Pellegrino la ribalta con due gol prima dell'intervallo, Oulai chiude nel recupero. Terza sconfitta di fila per Pisacane."
+  }
+ ],
+ "table_title": [
+  "LAZIO A +3,",
+  "TRE A 33."
+ ],
+ "table": [
+  [
+   1,
+   "Lazio",
+   36
+  ],
+  [
+   2,
+   "Roma",
+   33
+  ],
+  [
+   3,
+   "Inter",
+   33
+  ],
+  [
+   4,
+   "Milan",
+   33
+  ],
+  [
+   5,
+   "Como",
+   29
+  ]
+ ],
+ "table_note": "Dietro: Juventus e Frosinone a 24. In coda il Venezia sale a 10 ed esce dalla zona retrocessione; Sassuolo e Udinese 9, Parma ultimo a 8.",
+ "cta_title": [
+  "VENERDÌ",
+  "RIPARTE",
+  "LA SERIE A."
+ ],
+ "cta_body": "Si comincia a Udine con Udinese–Frosinone, domenica c'è il derby. Pagelle, tabellini e classifica della 14ª giornata su calcioallday.it",
+ "box": [
+  "Domenica c'è Lazio–Roma",
+  "La Lazio arriva al derby da imbattuta. Ci resta?"
+ ],
+ "cta_big": "20:45"
+}

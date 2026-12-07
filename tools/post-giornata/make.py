@@ -1,6 +1,6 @@
 """Post 7 CalcioAllDay - chiusura della giornata. Uso: python3 make.py spec.json
 spec: {cover_kicker, cover_title[], results:[[casa,gol,gol,trasferta]], stories:[{kicker,title[],body}],
-       table:[[pos,squadra,punti]], table_note, cta_title[], cta_body, box:[titolo,testo], tag}"""
+       table:[[pos,squadra,punti]], table_title[] (titolo classifica, deve essere vero), table_note, cta_title[], cta_body, box:[titolo,testo], tag}"""
 import json,sys
 from PIL import Image, ImageDraw, ImageFont
 NAVY=(20,38,56); MINT=(69,213,165); CREAM=(247,242,232); GREEN=(36,75,61)
@@ -74,7 +74,7 @@ for i,st in enumerate(sp['stories']):
             d.text((L-8,H-560),sc,font=f,fill=MINT)
             d.text((L,H-205),st.get('teams','').upper(),font=K(30),fill=CREAM)
     save(im,n)
-n+=1; im,d=base(n); y=head(d,"CLASSIFICA",["CINQUE SQUADRE","IN SEI PUNTI."],size=118,step=110)+30
+n+=1; im,d=base(n); y=head(d,"CLASSIFICA",sp.get("table_title",["CINQUE SQUADRE","IN SEI PUNTI."]),size=118,step=110)+30
 for i,(p,sq,pt) in enumerate(sp['table']):
     if i%2==0: d.rectangle([L,y-12,XR,y+84],fill=(36,75,61,150))
     d.text((L+24,y),str(p),font=T(56),fill=MINT); d.text((L+110,y),sq.upper(),font=T(56),fill=CREAM)
