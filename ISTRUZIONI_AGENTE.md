@@ -4,7 +4,7 @@ Sito: https://carloalbertogioja.com (GitHub Pages dal ramo `main`: ciò che è s
 
 ## Cosa aggiornare
 - **index.html**
-  - Hero `.h-news`: sempre 4 voci, ordine cronologico DECRESCENTE: prima gli eventi futuri, poi i più recenti passati fino ad arrivare a 4.
+  - Hero `.h-news`: TUTTI gli eventi futuri (un evento esce dall'hero solo quando la sua data è passata — richiesta di Carlo del 07/12/2026), poi i più recenti passati fino ad arrivare ad almeno 4 voci; ordine cronologico DECRESCENTE.
   - `#appuntamenti` ("In scena"): tutti gli eventi futuri + SEMPRE almeno gli 8 eventi passati più recenti, righe complete `.event-row` (testi IT + EN con classe `en-s` e `style="display:none"`), ordine cronologico DECRESCENTE.
   - Archivio eventi passati (a scomparsa): solo gli eventi più vecchi oltre quegli 8, righe compatte `opacity:.6`, ordine DECRESCENTE.
   - Bio, premi, teatri, media: solo con fatti verificati (email di Carlo, articoli, CV).
