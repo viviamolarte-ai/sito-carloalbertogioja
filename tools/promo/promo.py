@@ -101,7 +101,11 @@ def fact(r, short=False):
         bits.append('un\'espulsione')
     if r['bench']:
         bits.append('entrato dalla panchina')
-    if not bits:
+    if not bits and r['role'] == 'P':
+        mm = r['match']; sc = mm['score']; conc = sc['away'] if r['home'] else sc['home']
+        if conc == 0:
+            bits_txt = 'Porta inviolata'
+    if not bits and 'bits_txt' not in locals():
         mates = [x['vote'] for x in rows if x['teamId'] == r['teamId'] and x['match']['id'] == r['match']['id']]
         top = max(mates); n_top = mates.count(top)
         if r['vote'] == top:
@@ -191,6 +195,13 @@ def title(d, kicker, lines, y=210, size=124, step=116, maxw=XR - L):
 
 ORD = f'{rnd}ª'
 
+def link_in_bio(d, y):
+    # TikTok: i link nella descrizione non sono cliccabili (Carlo, 2/12)
+    d.text((L, y), 'TROVI TUTTO SUL SITO', font=T(56), fill=CREAM)
+    d.text((L, y + 64), 'calcioallday.it', font=K(32), fill=MINT)
+    f = T(42); t = 'LINK IN BIO'; tw = d.textlength(t, font=f)
+    d.rounded_rectangle([XR - tw - 64, y + 30, XR, y + 104], radius=37, fill=MINT); d.text((XR - tw - 32, y + 44), t, font=f, fill=NAVY)
+
 def save(im, path):
     if VERT:
         sys.path.insert(0, HERE); from verticale import fondo
@@ -230,8 +241,9 @@ def score_card(d, r, y):
 for i, r in enumerate(stars):
     im, d = canvas(n=i + 2, total=5)
     y = title(d, f"{r['team'].upper()} · TOP 11 {ORD} GIORNATA", [r['name'].upper()], size=120)
-    d.text((L - 12, y - 10), vfmt(r['vote']), font=T(560), fill=MINT)
-    yy = y + 600
+    vt = vfmt(r['vote']); fv = T(560 if ',' not in vt else 440)
+    d.text((L - 12, y - 10), vt, font=fv, fill=MINT)
+    yy = d.textbbox((L - 12, y - 10), vt, font=fv)[3] + 40   # il testo parte sotto la cifra (anche sotto la virgola)
     for ln in wrap(d, fact(r, short=True), B(42), XR - L - 20):
         d.text((L, yy), ln, font=B(42), fill=CREAM); yy += 58
     score_card(d, r, max(1070, yy + 24))
@@ -239,15 +251,17 @@ for i, r in enumerate(stars):
 
 im, d = canvas(n=5, total=5)
 y = title(d, f'PAGELLE {ORD} GIORNATA', ['TUTTE LE PAGELLE', 'SU CALCIOALLDAY.IT'], size=112, step=104)
-d.text((L, y + 24), 'Voti di tutti i calciatori, partita per partita:', font=B(38), fill=CREAM)
-y += 100
+d.text((L, y + 34), 'Voti di tutti i calciatori, partita per partita:', font=B(38), fill=CREAM)
+y += 116
 ms = sorted({r['match']['id']: r['match'] for r in rows}.values(), key=lambda m: m['kickoff'])
 for m in ms:
     sc = m['score']; hh, aa = tname(m['homeId']).upper(), tname(m['awayId']).upper()
     d.text((L, y), hh, font=T(46), fill=CREAM)
     mid = f"{sc['home']}–{sc['away']}"; d.text((470 - d.textlength(mid, font=T(46)) / 2, y), mid, font=T(46), fill=MINT)
     d.text((560, y), aa, font=T(46), fill=CREAM)
-    y += 58
+    y += 54 if VERT else 58
+if VERT:
+    link_in_bio(d, y + 12)
 save(im, f'{out}/top11-5.jpg')
 
 # Pagella per squadra (3 voti)
@@ -292,8 +306,9 @@ if VERT:
     for lab, r, col in (('IL MIGLIORE', top1, MINT), ('IL PEGGIORE', worst, TERRA)):
         im, d = canvas(url='calcioallday.it/pagelle')
         y = title(d, f"{lab} · {r['team'].upper()}", [r['name'].upper()], y=220, size=130)
-        d.text((L - 10, y + 10), vfmt(r['vote']), font=T(470), fill=col)
-        yy = y + 530
+        vt = vfmt(r['vote']); fv = T(470 if ',' not in vt else 380)
+        d.text((L - 10, y + 10), vt, font=fv, fill=col)
+        yy = d.textbbox((L - 10, y + 10), vt, font=fv)[3] + 40
         tx = fact(r, True) if r is top1 else (fact(r, True) if (r['og'] or r['red']) else f"Il voto più basso {contro(r['opp'])}.")
         if r is worst and worst_ties:
             tx += f" Stesso voto per altri {worst_ties}." if worst_ties > 1 else ' Stesso voto per un altro calciatore.'
@@ -306,6 +321,7 @@ if VERT:
     d.text((L, yy + 40), 'calcioallday.it/pagelle', font=T(90), fill=MINT)
     for ln in wrap(d, 'I voti di tutti i calciatori, partita per partita.', B(44), XR - L):
         d.text((L, yy + 160), ln, font=B(44), fill=CREAM); yy += 60
+    link_in_bio(d, yy + 200)
     fr.append(im)
     for i, im in enumerate(fr):
         save(im, f'{out}/tiktok-{i + 1}.jpg')

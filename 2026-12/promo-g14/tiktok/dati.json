@@ -1,0 +1,106 @@
+{
+ "round": 14,
+ "module": "3-4-3",
+ "top11": [
+  {
+   "name": "Wladimiro Falcone",
+   "team": "Lecce",
+   "role": "P",
+   "vote": 8.0
+  },
+  {
+   "name": "Ricardo Mangas",
+   "team": "Monza",
+   "role": "D",
+   "vote": 7.5
+  },
+  {
+   "name": "Antoine Hainaut",
+   "team": "Venezia",
+   "role": "D",
+   "vote": 7.0
+  },
+  {
+   "name": "Jamil Siebert",
+   "team": "Lecce",
+   "role": "D",
+   "vote": 7.0
+  },
+  {
+   "name": "Alessio Zerbin",
+   "team": "Frosinone",
+   "role": "C",
+   "vote": 8.0
+  },
+  {
+   "name": "Cesare Casadei",
+   "team": "Torino",
+   "role": "C",
+   "vote": 7.0
+  },
+  {
+   "name": "Tommaso Pobega",
+   "team": "Bologna",
+   "role": "C",
+   "vote": 7.0
+  },
+  {
+   "name": "Matteo Dagasso",
+   "team": "Venezia",
+   "role": "C",
+   "vote": 7.0
+  },
+  {
+   "name": "Mateo Pellegrino",
+   "team": "Fiorentina",
+   "role": "A",
+   "vote": 7.5
+  },
+  {
+   "name": "Andrea Adorante",
+   "team": "Venezia",
+   "role": "A",
+   "vote": 7.5
+  },
+  {
+   "name": "Tomáš Bobček",
+   "team": "Frosinone",
+   "role": "A",
+   "vote": 7.5
+  }
+ ],
+ "stars": [
+  {
+   "name": "Alessio Zerbin",
+   "team": "Frosinone",
+   "vote": 8.0,
+   "fact": "Un gol, un assist in Frosinone–Inter 4-4."
+  },
+  {
+   "name": "Wladimiro Falcone",
+   "team": "Lecce",
+   "vote": 8.0,
+   "fact": "Porta inviolata in Napoli–Lecce 0-1."
+  },
+  {
+   "name": "Mateo Pellegrino",
+   "team": "Fiorentina",
+   "vote": 7.5,
+   "fact": "Doppietta in Fiorentina–Cagliari 3-1."
+  }
+ ],
+ "best": {
+  "name": "Alessio Zerbin",
+  "team": "Frosinone",
+  "vote": 8.0,
+  "fact": "Un gol, un assist in Frosinone–Inter 4-4."
+ },
+ "worst": {
+  "name": "Christian Kabasele",
+  "team": "Udinese",
+  "vote": 4.5,
+  "ties": 3,
+  "fact": "Un autogol in Juventus–Udinese 4-0."
+ },
+ "cards": []
+}
