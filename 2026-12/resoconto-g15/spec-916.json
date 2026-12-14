@@ -1,0 +1,126 @@
+{
+ "cover_kicker": "SERIE A · 15ª GIORNATA, DOMENICA E LUNEDÌ",
+ "cover_title": [
+  "IL MONZA",
+  "PASSA A TORINO."
+ ],
+ "row_h": 106,
+ "row_font": 52,
+ "row_score": 64,
+ "results": [
+  [
+   "Lazio",
+   2,
+   1,
+   "Roma"
+  ],
+  [
+   "Inter",
+   3,
+   3,
+   "Torino"
+  ],
+  [
+   "Parma",
+   1,
+   0,
+   "Fiorentina"
+  ],
+  [
+   "Napoli",
+   1,
+   1,
+   "Milan"
+  ],
+  [
+   "Atalanta",
+   3,
+   0,
+   "Genoa"
+  ],
+  [
+   "Juventus",
+   1,
+   2,
+   "Monza"
+  ]
+ ],
+ "highlight": 5,
+ "stories": [
+  {
+   "kicker": "JUVENTUS–MONZA",
+   "title": [
+    "IL MONZA",
+    "FA IL BIS",
+    "DOPO IL COMO."
+   ],
+   "score": "1–2",
+   "teams": "Juventus–Monza",
+   "body": "La squadra di Jurić vince allo Stadium e per la prima volta in stagione mette in fila due successi. Sale a 16 punti, come il Torino."
+  },
+  {
+   "kicker": "ATALANTA–GENOA",
+   "title": [
+    "KRSTOVIĆ",
+    "ARRIVA A DIECI."
+   ],
+   "score": "3–0",
+   "teams": "Atalanta–Genoa",
+   "body": "Elmas apre, Krstović raddoppia a inizio ripresa. L'Atalanta di Sarri non vinceva in casa dal 12 ottobre: sale a 22, come il Bologna, e allunga a otto la serie senza sconfitte, coppe comprese."
+  },
+  {
+   "kicker": "JUVENTUS",
+   "title": [
+    "SETTIMA,",
+    "A -3 DAL",
+    "FROSINONE."
+   ],
+   "score": "24",
+   "teams": "Punti dopo 15 giornate",
+   "body": "Seconda sconfitta in casa, la prima dallo 0-3 con la Lazio del 18 ottobre. Yildiz parte dalla panchina ed entra solo nel finale. Sabato sera la Juve è all'Olimpico contro la Roma."
+  }
+ ],
+ "table": [
+  [
+   1,
+   "Lazio",
+   39
+  ],
+  [
+   2,
+   "Inter",
+   34
+  ],
+  [
+   3,
+   "Milan",
+   34
+  ],
+  [
+   4,
+   "Roma",
+   33
+  ],
+  [
+   5,
+   "Como",
+   32
+  ]
+ ],
+ "table_title": [
+  "CINQUE SQUADRE",
+  "IN SETTE PUNTI."
+ ],
+ "table_note": "In coda: Lecce 13, Fiorentina e Sassuolo 12, Parma e Venezia 11, Udinese ultima a 9.",
+ "cta_title": [
+  "VENERDÌ",
+  "SI RIPARTE",
+  "DA FROSINONE."
+ ],
+ "cta_body": "Frosinone–Lazio alle 18:30, poi Lecce–Inter alle 20:45. Trovi tutto sul sito calcioallday.it: link in bio.",
+ "box": [
+  "Il Monza allo Stadium",
+  "Colpa della Juve o merito del Monza?"
+ ],
+ "cta_big": "18:30"
+}
