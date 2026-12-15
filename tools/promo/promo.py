@@ -124,6 +124,9 @@ if os.environ.get('FATTI'):
             if r['name'] in fx and k in fx[r['name']]:
                 r[k] = fx[r['name']][k]
 
+# TESTI=<file.json> con {"Nome Cognome": "frase"}: sostituisce il testo automatico nelle slide «migliore e peggiore».
+TESTI = json.load(open(os.environ['TESTI'])) if os.environ.get('TESTI') else {}
+
 best_key = lambda r: (-r['vote'], -(r['goals'] - r['pens']), -r['goals'], -r['assists'], r['bench'], r['name'])
 
 # ---------- Top 11: modulo con la somma di voti più alta ----------
@@ -310,6 +313,7 @@ if VERT:
         d.text((L - 10, y + 10), vt, font=fv, fill=col)
         yy = d.textbbox((L - 10, y + 10), vt, font=fv)[3] + 40
         tx = fact(r, True) if r is top1 else (fact(r, True) if (r['og'] or r['red']) else f"Il voto più basso {contro(r['opp'])}.")
+        tx = TESTI.get(r['name'], tx)
         if r is worst and worst_ties:
             tx += f" Stesso voto per altri {worst_ties}." if worst_ties > 1 else ' Stesso voto per un altro calciatore.'
         for ln in wrap(d, tx, B(46), XR - L):
