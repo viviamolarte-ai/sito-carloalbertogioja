@@ -1,0 +1,106 @@
+{
+ "round": 15,
+ "module": "3-4-3",
+ "top11": [
+  {
+   "name": "Filip Stanković",
+   "team": "Venezia",
+   "role": "P",
+   "vote": 8.0
+  },
+  {
+   "name": "Jacobo Ramón",
+   "team": "Como",
+   "role": "D",
+   "vote": 7.5
+  },
+  {
+   "name": "Emanuele Valeri",
+   "team": "Parma",
+   "role": "D",
+   "vote": 7.0
+  },
+  {
+   "name": "Ilario Monterisi",
+   "team": "Frosinone",
+   "role": "D",
+   "vote": 7.0
+  },
+  {
+   "name": "Eljif Elmas",
+   "team": "Atalanta",
+   "role": "C",
+   "vote": 7.0
+  },
+  {
+   "name": "Gvidas Gineitis",
+   "team": "Torino",
+   "role": "C",
+   "vote": 7.0
+  },
+  {
+   "name": "Idrissa Touré",
+   "team": "Monza",
+   "role": "C",
+   "vote": 7.0
+  },
+  {
+   "name": "Kristian Thorstvedt",
+   "team": "Sassuolo",
+   "role": "C",
+   "vote": 7.0
+  },
+  {
+   "name": "Lautaro Martínez",
+   "team": "Inter",
+   "role": "A",
+   "vote": 7.5
+  },
+  {
+   "name": "Christian Pulisic",
+   "team": "Milan",
+   "role": "A",
+   "vote": 7.0
+  },
+  {
+   "name": "Ché Adams",
+   "team": "Torino",
+   "role": "A",
+   "vote": 7.0
+  }
+ ],
+ "stars": [
+  {
+   "name": "Filip Stanković",
+   "team": "Venezia",
+   "vote": 8.0,
+   "fact": "Porta inviolata in Cagliari–Venezia 0-0."
+  },
+  {
+   "name": "Jacobo Ramón",
+   "team": "Como",
+   "vote": 7.5,
+   "fact": "Il voto più alto della sua squadra in Como–Bologna 2-1."
+  },
+  {
+   "name": "Lautaro Martínez",
+   "team": "Inter",
+   "vote": 7.5,
+   "fact": "Il voto più alto della sua squadra in Inter–Torino 3-3."
+  }
+ ],
+ "best": {
+  "name": "Filip Stanković",
+  "team": "Venezia",
+  "vote": 8.0,
+  "fact": "Porta inviolata in Cagliari–Venezia 0-0."
+ },
+ "worst": {
+  "name": "Oumar Solet",
+  "team": "Udinese",
+  "vote": 4.0,
+  "ties": 0,
+  "fact": "Nella Top 11 della giornata in Udinese–Frosinone 2-3."
+ },
+ "cards": []
+}
