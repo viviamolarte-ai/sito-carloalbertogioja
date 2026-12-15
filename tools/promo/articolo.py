@@ -98,7 +98,7 @@ for i, h in enumerate(heads):
     d.text((L, y - 6), str(i + 1), font=S(110), fill=TERRA)
     yy = y
     for ln in wrap(d, h, S(56), TW - 110): d.text((L + 110, yy), ln, font=S(56), fill=INK); yy += 66
-    y = max(y + 130, yy + 40)
+    y = max(y + 150, yy + 40)   # 150: la cifra non tocca il filetto con i titoletti di una riga
     if i < len(heads) - 1: d.line([(L, y - 24), (W - L, y - 24)], fill=(23, 33, 43, 40), width=2)
 texture(d, y + 20, H - 300); button(d, 'CONTINUA SUL SITO')
 save(im, f'{out}/articolo-2.jpg')
