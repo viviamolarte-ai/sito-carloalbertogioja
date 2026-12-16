@@ -78,7 +78,7 @@ y = para(d, y + 34, 'A Bergamo arriva il Mjällby, campione di Svezia nel 2025. 
 row(d, y + 34, 'ATALANTA', '21:00', 'MJÄLLBY', 130, 66)
 y += 34 + 130 + 22
 f = K(30)
-d.text((L + 30, y), '6ª con 10 punti', font=f, fill=CREAM); t = '20ª con 7 punti'; d.text((RX - 30 - d.textlength(t, font=f), y), t, font=f, fill=CREAM)
+d.text((L + 30, y), '6ª con 10 punti', font=f, fill=CREAM); t = '20° con 7 punti'; d.text((RX - 30 - d.textlength(t, font=f), y), t, font=f, fill=CREAM)
 save(im, 'conf-1.jpg')
 
 # 2 classifica intorno alla soglia
