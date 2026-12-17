@@ -1,37 +1,46 @@
 {
- "post": "post38_v2",
+ "post": "post38_v3",
  "deco": true,
  "slides": [
   {
-   "type": "text",
-   "eyebrow": "Consigli di stagione",
-   "title": "Alla fiera degli sposi",
-   "text": "Si entra con un'idea e si esce con dodici sacchetti di brochure."
+   "type": "photo",
+   "image": "photos/p03_gospel.jpg",
+   "focus": "center 40%",
+   "img_height": 720,
+   "eyebrow": "Musica dal vivo",
+   "title": "Se cantano tutti",
+   "text": "Un coro gospel, una band e gli invitati che battono le mani."
   },
   {
    "type": "list",
-   "eyebrow": "Prima di uscire di casa",
-   "title": "In borsa",
+   "eyebrow": "Quando farli entrare",
+   "title": "5 momenti",
    "items": [
-    "Il luogo della cerimonia e la data",
-    "Un numero di invitati, anche a spanne",
-    "Due o tre foto di ciò che vi piace",
-    "Una penna, per scrivere sui bigliettini",
-    "Scarpe comode, sul serio"
+    "L'ingresso, con le voci del coro",
+    "L'uscita, tra gli applausi",
+    "L'aperitivo, con il trio jazz",
+    "Il taglio della torta",
+    "Le danze, con la band al completo"
    ]
   },
   {
-   "type": "text",
-   "eyebrow": "Dopo la fiera",
-   "title": "Troppi bigliettini?",
-   "text": "Con noi parlate con una persona sola, che coordina tutti i servizi del vostro matrimonio."
+   "type": "question",
+   "eyebrow": "Scrivetecelo nei commenti",
+   "title": "Chi canta di più?",
+   "options": [
+    "La mamma della sposa",
+    "I testimoni, fuori tempo",
+    "Lo zio, tutte le seconde voci",
+    "Noi due, senza vergogna",
+    "Il cameriere, sorprendentemente bravo"
+   ]
   },
   {
    "type": "cta",
-   "eyebrow": "Un solo referente",
+   "eyebrow": "La vostra musica",
    "title": "Iniziamo insieme",
    "text": "Un unico referente per musica, foto, fiori, wedding website, wedding planner e tanto altro.",
-   "cta": "Raccontateci che cosa vi è piaciuto."
+   "cta": "Raccontateci che musica vi piace."
   }
  ]
 }
