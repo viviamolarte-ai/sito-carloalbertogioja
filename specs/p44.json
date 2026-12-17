@@ -1,12 +1,12 @@
 {
- "post": "post44_v1",
+ "post": "post44_v2",
  "deco": true,
  "slides": [
   {
-   "type": "text",
+   "type": "cover",
+   "image": "photos/originali/fotografi/gianluca_politi/matrimonio_gm/mare.jpg",
    "eyebrow": "Il primo passo",
-   "title": "Come si comincia con noi",
-   "text": "Con una mail, anche di tre righe."
+   "title": "Come si comincia con noi"
   },
   {
    "type": "list",
@@ -36,7 +36,7 @@
    "type": "cta",
    "eyebrow": "Raccontateci",
    "title": "Iniziamo insieme",
-   "text": "Musica, foto e video, fiori, intrattenimento, Wedding Website: partiamo da ciò che vi serve.",
+   "text": "Un unico referente per musica, foto, fiori, wedding website, wedding planner e tanto altro.",
    "cta": "Bastano il luogo e il periodo."
   }
  ]
