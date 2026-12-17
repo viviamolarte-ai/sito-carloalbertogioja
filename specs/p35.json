@@ -1,0 +1,31 @@
+{
+ "post": "post35_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "text",
+   "eyebrow": "Per chi ha i minuti contati",
+   "title": "Poco tempo? Ci sono i pacchetti",
+   "text": "Più servizi già riuniti, con informazioni chiare fin da subito."
+  },
+  {
+   "type": "list",
+   "eyebrow": "Sono pensati per voi se…",
+   "title": "Siete voi?",
+   "items": [
+    "Parlate di nozze solo dopo cena",
+    "Vi sposate lontano da dove vivete",
+    "Avete quaranta schede aperte",
+    "Uno dei due è sempre in viaggio",
+    "Volete tenervi liberi i weekend"
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "I nostri pacchetti",
+   "title": "Iniziamo insieme",
+   "text": "Fissati il luogo della cerimonia e la data, scegliamo insieme il pacchetto che vi somiglia.",
+   "cta": "Raccontateci dove e quando vi sposate."
+  }
+ ]
+}

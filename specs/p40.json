@@ -1,0 +1,34 @@
+{
+ "post": "post40_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "photo",
+   "image": "photos/p07_carlo_marco.jpg",
+   "focus": "center 50%",
+   "img_height": 760,
+   "eyebrow": "Dietro le quinte",
+   "title": "Il lavoro che non si vede",
+   "text": "Voi guardate la festa, noi le prese di corrente."
+  },
+  {
+   "type": "list",
+   "eyebrow": "Quello a cui pensiamo noi",
+   "title": "Prima che arriviate",
+   "items": [
+    "Gli orari di arrivo di ogni fornitore",
+    "Spazio e corrente per i musicisti",
+    "La luce giusta per le foto",
+    "I fiori a posto prima degli invitati",
+    "Un solo referente per ogni dubbio"
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Un solo referente",
+   "title": "Iniziamo insieme",
+   "text": "Coordiniamo musica, foto e video, fiori, intrattenimento e Wedding Website.",
+   "cta": "Raccontateci la vostra giornata."
+  }
+ ]
+}

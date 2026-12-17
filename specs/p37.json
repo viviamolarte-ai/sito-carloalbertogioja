@@ -1,0 +1,31 @@
+{
+ "post": "post37_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "text",
+   "eyebrow": "Li conosciamo tutti",
+   "title": "L'invitato che non manca mai",
+   "text": "A ogni matrimonio ce n'è almeno uno. Vediamo se lo riconoscete."
+  },
+  {
+   "type": "question",
+   "eyebrow": "Scrivetecelo nei commenti",
+   "title": "Chi è il vostro?",
+   "options": [
+    "La zia che piange in parcheggio",
+    "«Io non ballo», poi chiude la pista",
+    "Il cugino che vuole il microfono",
+    "Chi fotografa solo il buffet",
+    "Il testimone che ha perso le fedi"
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Intrattenimento",
+   "title": "Iniziamo insieme",
+   "text": "Musica dal vivo, artisti, caricaturista, balli, animazione per i bambini: la festa la pensiamo sui vostri invitati.",
+   "cta": "Raccontateci chi ci sarà."
+  }
+ ]
+}

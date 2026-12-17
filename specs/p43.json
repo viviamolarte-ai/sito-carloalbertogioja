@@ -1,0 +1,37 @@
+{
+ "post": "post43_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "text",
+   "eyebrow": "Confessioni da sposi",
+   "title": "La prima discussione",
+   "text": "Siete d'accordo su tutto? Allora non avete ancora parlato dei tavoli."
+  },
+  {
+   "type": "question",
+   "eyebrow": "Scrivetecelo nei commenti",
+   "title": "E voi, su cosa?",
+   "options": [
+    "Il posto dello zio a tavola",
+    "La playlist, dal primo brano",
+    "Quanti sono «pochi intimi»",
+    "La cravatta con i dinosauri",
+    "Niente. Per ora."
+   ]
+  },
+  {
+   "type": "text",
+   "eyebrow": "Con noi",
+   "title": "Vi ascoltiamo tutti e due",
+   "text": "Se avete idee diverse, cerchiamo insieme quella che piace a entrambi."
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Un solo referente",
+   "title": "Iniziamo insieme",
+   "text": "Una persona che conosce i gusti di tutti e due e coordina ogni servizio.",
+   "cta": "Raccontateci le vostre due versioni."
+  }
+ ]
+}

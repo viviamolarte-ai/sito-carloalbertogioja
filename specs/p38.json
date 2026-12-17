@@ -1,0 +1,37 @@
+{
+ "post": "post38_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "text",
+   "eyebrow": "Consigli di stagione",
+   "title": "Alla fiera degli sposi",
+   "text": "Si entra con un'idea e si esce con dodici sacchetti di brochure."
+  },
+  {
+   "type": "list",
+   "eyebrow": "Prima di uscire di casa",
+   "title": "In borsa",
+   "items": [
+    "Il luogo della cerimonia e la data",
+    "Un numero di invitati, anche a spanne",
+    "Due o tre foto di ciò che vi piace",
+    "Una penna, per scrivere sui bigliettini",
+    "Scarpe comode, sul serio"
+   ]
+  },
+  {
+   "type": "text",
+   "eyebrow": "Dopo la fiera",
+   "title": "Troppi bigliettini?",
+   "text": "Con noi parlate con una persona sola, che coordina tutti i servizi del vostro matrimonio."
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Un solo referente",
+   "title": "Iniziamo insieme",
+   "text": "Musica, foto e video, fiori, intrattenimento, Wedding Website: li coordiniamo noi.",
+   "cta": "Raccontateci che cosa vi è piaciuto."
+  }
+ ]
+}

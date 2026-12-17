@@ -1,0 +1,43 @@
+{
+ "post": "post41_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "cover",
+   "image": "photos/p08_arco.jpg",
+   "eyebrow": "Cerimonia all'aperto",
+   "title": "E se piove?"
+  },
+  {
+   "type": "list",
+   "eyebrow": "Da decidere con calma",
+   "title": "Il piano B",
+   "items": [
+    "Uno spazio al coperto che vi piaccia",
+    "L'ora in cui si decide se spostarsi",
+    "Fiori e allestimenti da spostare",
+    "Un riparo per musicisti e strumenti",
+    "Ombrelli belli, stanno bene in foto"
+   ]
+  },
+  {
+   "type": "question",
+   "eyebrow": "Scrivetecelo nei commenti",
+   "title": "Voi che tipi siete?",
+   "options": [
+    "«Tanto non piove»",
+    "Tre app del meteo, tutte diverse",
+    "La nonna che sente le ginocchia",
+    "Stivali di gomma sotto l'abito",
+    "Sposa bagnata, sposa fortunata"
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Un solo referente",
+   "title": "Iniziamo insieme",
+   "text": "Se il programma cambia, avvisiamo noi tutti i fornitori.",
+   "cta": "Raccontateci dove vi sposate."
+  }
+ ]
+}

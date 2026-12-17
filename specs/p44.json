@@ -1,0 +1,43 @@
+{
+ "post": "post44_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "text",
+   "eyebrow": "Il primo passo",
+   "title": "Come si comincia con noi",
+   "text": "Con una mail, anche di tre righe."
+  },
+  {
+   "type": "list",
+   "eyebrow": "Dalla mail alla festa",
+   "title": "5 passi",
+   "items": [
+    "Ci scrivete dove e quando",
+    "Ci raccontate come lo immaginate",
+    "Scegliamo insieme i servizi",
+    "Prepariamo la proposta su misura",
+    "Un solo referente, fino alla festa"
+   ]
+  },
+  {
+   "type": "question",
+   "eyebrow": "Scrivetecelo nei commenti",
+   "title": "A che punto siete?",
+   "options": [
+    "Abbiamo l'anello e basta",
+    "Data fissata, panico pure",
+    "Abbiamo solo la playlist",
+    "Mia madre ha già prenotato tutto",
+    "Lui non sa ancora niente"
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Raccontateci",
+   "title": "Iniziamo insieme",
+   "text": "Musica, foto e video, fiori, intrattenimento, Wedding Website: partiamo da ciò che vi serve.",
+   "cta": "Bastano il luogo e il periodo."
+  }
+ ]
+}

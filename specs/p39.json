@@ -1,0 +1,43 @@
+{
+ "post": "post39_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "text",
+   "eyebrow": "La canzone dedica",
+   "title": "Voi le parole, noi la musica",
+   "text": "Raccontateci la vostra storia: ci giochiamo un po' e diventa una canzone."
+  },
+  {
+   "type": "list",
+   "eyebrow": "Cosa ci potete raccontare",
+   "title": "Vale tutto",
+   "items": [
+    "Il primo appuntamento andato storto",
+    "Il soprannome segreto",
+    "La frase che dite sempre",
+    "Il viaggio in cui avete perso il treno",
+    "Chi dei due ha scritto per primo"
+   ]
+  },
+  {
+   "type": "question",
+   "eyebrow": "Scrivetecelo nei commenti",
+   "title": "E la vostra?",
+   "options": [
+    "Un lento, con fazzoletti",
+    "Un tormentone estivo",
+    "Un rock, ma con affetto",
+    "Uno stornello con le rime storte",
+    "Una sigla da cartone animato"
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Canzone dedica",
+   "title": "Iniziamo insieme",
+   "text": "Una sorpresa da far partire al ricevimento, al taglio della torta o quando meno se l'aspettano.",
+   "cta": "Mandateci le prime parole."
+  }
+ ]
+}

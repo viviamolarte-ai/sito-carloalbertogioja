@@ -1,0 +1,37 @@
+{
+ "post": "post36_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "text",
+   "eyebrow": "Consigli per gli sposi",
+   "title": "La lista degli invitati",
+   "text": "Comincia in due e finisce con una zia che telefona."
+  },
+  {
+   "type": "list",
+   "eyebrow": "Un passo alla volta",
+   "title": "Chi c'è?",
+   "items": [
+    "Prima il luogo della cerimonia e la data",
+    "I nomi senza cui non vi sposereste",
+    "Le famiglie, una lista a testa",
+    "I bambini, da contare a parte",
+    "Chi arriva da fuori e dorme lì"
+   ]
+  },
+  {
+   "type": "text",
+   "eyebrow": "Il vostro Wedding Website",
+   "title": "E le risposte?",
+   "text": "Gli invitati confermano la presenza da un link. Il sito lo creiamo noi, con il vostro nome e il vostro stile."
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Wedding Website",
+   "title": "Iniziamo insieme",
+   "text": "Conferme, programma, mappa, lista nozze e la vostra storia in un solo link.",
+   "cta": "Vi mostriamo volentieri un esempio."
+  }
+ ]
+}

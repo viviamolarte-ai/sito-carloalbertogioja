@@ -1,0 +1,43 @@
+{
+ "post": "post42_v1",
+ "deco": true,
+ "slides": [
+  {
+   "type": "cover",
+   "image": "photos/p08_chiesa.jpg",
+   "eyebrow": "Fiori e allestimenti",
+   "title": "Di che colore è il vostro sì?"
+  },
+  {
+   "type": "list",
+   "eyebrow": "Da dove si parte",
+   "title": "I colori",
+   "items": [
+    "Il luogo della cerimonia",
+    "La stagione e i suoi fiori",
+    "La luce: mattina o sera",
+    "L'abito e il suo tono di bianco",
+    "Il fiore a cui siete affezionati"
+   ]
+  },
+  {
+   "type": "question",
+   "eyebrow": "Scrivetecelo nei commenti",
+   "title": "Il vostro colore?",
+   "options": [
+    "Bianco e verde, senza discussioni",
+    "Rosa, in tutte le sfumature",
+    "Giallo limone, siamo ottimisti",
+    "Bordeaux, come il vino",
+    "Lui ha detto «beige»"
+   ]
+  },
+  {
+   "type": "cta",
+   "eyebrow": "Fiori e allestimenti",
+   "title": "Iniziamo insieme",
+   "text": "Bouquet, addobbi, arco, centrotavola e tableau: li pensiamo con voi, partendo dal luogo.",
+   "cta": "Raccontateci i vostri colori."
+  }
+ ]
+}
