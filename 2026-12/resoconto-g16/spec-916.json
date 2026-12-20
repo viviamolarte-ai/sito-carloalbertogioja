@@ -1,0 +1,119 @@
+{
+ "cover_kicker": "SERIE A · 16ª GIORNATA, LA DOMENICA",
+ "cover_title": [
+  "IL NAPOLI NON",
+  "TIENE A BERGAMO."
+ ],
+ "row_h": 130,
+ "row_font": 58,
+ "row_score": 72,
+ "results": [
+  [
+   "Fiorentina",
+   1,
+   3,
+   "Bologna"
+  ],
+  [
+   "Torino",
+   1,
+   0,
+   "Cagliari"
+  ],
+  [
+   "Venezia",
+   1,
+   2,
+   "Monza"
+  ],
+  [
+   "Genoa",
+   0,
+   2,
+   "Udinese"
+  ],
+  [
+   "Atalanta",
+   2,
+   2,
+   "Napoli"
+  ]
+ ],
+ "highlight": 4,
+ "stories": [
+  {
+   "kicker": "ATALANTA–NAPOLI",
+   "title": [
+    "ATALANTA,",
+    "DUE VOLTE",
+    "IL PARI."
+   ],
+   "score": "2–2",
+   "teams": "Atalanta–Napoli",
+   "body": "Kessié su rigore pareggia il gol di Højlund, Krstović quello di McTominay. Il Napoli di Allegri non vince da quattro partite e resta a 21 punti, due sotto l'Atalanta di Sarri."
+  },
+  {
+   "kicker": "VENEZIA–MONZA",
+   "title": [
+    "VARELA",
+    "A QUOTA 13."
+   ],
+   "score": "1–2",
+   "teams": "Venezia–Monza",
+   "body": "Adams porta avanti il Venezia, Akinsanmiro pareggia prima della mezz'ora e Varela decide nella ripresa. Terza vittoria di fila per il Monza di Jurić; Malen, primo nei marcatori, è a un gol."
+  },
+  {
+   "kicker": "FIORENTINA–BOLOGNA",
+   "title": [
+    "OULAI ESPULSO,",
+    "IL BOLOGNA",
+    "LA RIBALTA."
+   ],
+   "score": "1–3",
+   "teams": "Fiorentina–Bologna",
+   "body": "Segna Pellegrino, nella ripresa pareggia Darmian e Oulai prende il secondo giallo. Poi Piccoli su rigore e Odgaard. La Fiorentina di Vanoli è quartultima a 12 punti."
+  }
+ ],
+ "table": [
+  [
+   1,
+   "Lazio",
+   42
+  ],
+  [
+   2,
+   "Inter",
+   37
+  ],
+  [
+   3,
+   "Milan",
+   35
+  ],
+  [
+   4,
+   "Roma",
+   33
+  ],
+  [
+   5,
+   "Como",
+   33
+  ]
+ ],
+ "table_title": [
+  "LAZIO IN TESTA",
+  "FINO A GENNAIO."
+ ],
+ "table_note": "In coda: Lecce 13, Fiorentina e Udinese 12, Venezia e Parma ultime a 11.",
+ "cta_title": [
+  "MARTEDÌ",
+  "LA SUPERCOPPA."
+ ],
+ "cta_body": "Inter–Lazio a San Siro, gara secca. Il campionato riparte sabato 2 gennaio con Cagliari–Genoa alle 12:30. Trovi tutto sul sito calcioallday.it: link in bio.",
+ "box": [
+  "Atalanta–Napoli 2-2",
+  "Pareggio giusto a Bergamo?"
+ ],
+ "cta_big": "21:00"
+}
