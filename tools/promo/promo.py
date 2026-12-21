@@ -41,7 +41,10 @@ vfmt = lambda v: (f'{v:.1f}'.replace('.', ',')).replace(',0', '')
 surname = lambda n: n if ' ' not in n else n.split(' ', 1)[1] if len(n.split()) == 2 else n.split()[-1]
 
 PARTICLES = {'de', 'da', 'di', 'van', 'von', 'dos', 'del', 'della', 'dal', 'le', 'la', 'ter', 'den'}
+SHORT = {'Christ Inao Oulaï': 'Oulaï'}   # cognomi da tabellino quando la regola automatica sbaglia
 def last(n):
+    if n in SHORT:
+        return SHORT[n]
     parts = n.split()
     if len(parts) == 1:
         return n
@@ -228,7 +231,7 @@ for row, yy in zip(lines, ys):
     for i, r in enumerate(sorted(row, key=lambda r: r['name'])):
         cx = L + 24 + (i + 0.5) * (XR - 24 - L - 24) / n
         nm = r['short'].upper(); f = T(46)
-        while d.textlength(nm, font=f) > ((XR - L - 48) / n) - 10 and f.size > 28: f = T(f.size - 2)
+        while d.textlength(nm, font=f) > ((XR - L - 48) / n) - 24 and f.size > 28: f = T(f.size - 2)
         w = d.textlength(nm, font=f); d.text((cx - w / 2, yy - 30), nm, font=f, fill=CREAM)
         tm = r['team'].upper(); w = d.textlength(tm, font=K(20)); d.text((cx - w / 2, yy + 22), tm, font=K(20), fill=MINT)
 save(im, f'{out}/top11-1.jpg')
