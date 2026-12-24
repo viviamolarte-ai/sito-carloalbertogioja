@@ -1,9 +1,11 @@
 {
- "post": "post36_v1",
+ "post": "post36_v2",
  "deco": true,
  "slides": [
   {
-   "type": "text",
+   "type": "photo",
+   "image": "photos/originali/fotografi/gianluca_politi/matrimonio_gm/navata.jpg",
+   "img_height": 720,
    "eyebrow": "Consigli per gli sposi",
    "title": "La lista degli invitati",
    "text": "Comincia in due e finisce con una zia che telefona."
@@ -18,13 +20,19 @@
     "Le famiglie, una lista a testa",
     "I bambini, da contare a parte",
     "Chi arriva da fuori e dorme lì"
-   ]
+   ],
+   "image": "photos/dettagli/gm_sabbia_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "text",
    "eyebrow": "Il vostro Wedding Website",
    "title": "E le risposte?",
-   "text": "Gli invitati confermano la presenza da un link. Il sito lo creiamo noi, con il vostro nome e il vostro stile."
+   "text": "Gli invitati confermano la presenza da un link. Il sito lo creiamo noi, con il vostro nome e il vostro stile.",
+   "image": "photos/dettagli/gm_risata_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "cta",

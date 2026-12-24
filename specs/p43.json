@@ -1,9 +1,11 @@
 {
- "post": "post43_v1",
+ "post": "post43_v2",
  "deco": true,
  "slides": [
   {
-   "type": "text",
+   "type": "photo",
+   "image": "photos/originali/fotografi/gianluca_politi/matrimonio_ll/campagna.jpg",
+   "img_height": 720,
    "eyebrow": "Confessioni da sposi",
    "title": "La prima discussione",
    "text": "Siete d'accordo su tutto? Allora non avete ancora parlato dei tavoli."
@@ -24,14 +26,20 @@
    "type": "text",
    "eyebrow": "Con noi",
    "title": "Vi ascoltiamo tutti e due",
-   "text": "Se avete idee diverse, cerchiamo insieme quella che piace a entrambi."
+   "text": "Se avete idee diverse, cerchiamo insieme quella che piace a entrambi.",
+   "image": "photos/dettagli/ll_primoballo_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "cta",
    "eyebrow": "Un solo referente",
    "title": "Iniziamo insieme",
    "text": "Una persona che conosce i gusti di tutti e due e coordina ogni servizio.",
-   "cta": "Raccontateci le vostre due versioni."
+   "cta": "Raccontateci le vostre due versioni.",
+   "image": "photos/dettagli/ll_uscita_band.jpg",
+   "band_height": 300,
+   "focus": "center"
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
- "post": "post35_v1",
+ "post": "post35_v2",
  "deco": true,
  "slides": [
   {
-   "type": "text",
+   "type": "cover",
+   "image": "photos/dettagli/am_auto_cover.jpg",
    "eyebrow": "Per chi ha i minuti contati",
-   "title": "Poco tempo? Ci sono i pacchetti",
-   "text": "Più servizi già riuniti, con informazioni chiare fin da subito."
+   "title": "Poco tempo? Ci sono i pacchetti"
   },
   {
    "type": "list",
@@ -18,14 +18,20 @@
     "Avete quaranta schede aperte",
     "Uno dei due è sempre in viaggio",
     "Volete tenervi liberi i weekend"
-   ]
+   ],
+   "image": "photos/dettagli/am_bretelle_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "cta",
    "eyebrow": "I nostri pacchetti",
    "title": "Iniziamo insieme",
    "text": "Fissati il luogo della cerimonia e la data, scegliamo insieme il pacchetto che vi somiglia.",
-   "cta": "Raccontateci dove e quando vi sposate."
+   "cta": "Raccontateci dove e quando vi sposate.",
+   "image": "photos/dettagli/am_bouquet_band.jpg",
+   "band_height": 300,
+   "focus": "center"
   }
  ]
 }

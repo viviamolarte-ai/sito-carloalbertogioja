@@ -1,15 +1,12 @@
 {
- "post": "post40_v2",
+ "post": "post40_v3",
  "deco": true,
  "slides": [
   {
-   "type": "photo",
-   "image": "photos/p07_carlo_marco.jpg",
-   "focus": "center 50%",
-   "img_height": 760,
+   "type": "cover",
+   "image": "photos/dettagli/musica_2430_cover.jpg",
    "eyebrow": "Dietro le quinte",
-   "title": "Il lavoro che non si vede",
-   "text": "Voi guardate la festa, noi le prese di corrente."
+   "title": "Il lavoro che non si vede"
   },
   {
    "type": "list",
@@ -21,14 +18,20 @@
     "La luce giusta per le foto",
     "I fiori a posto prima degli invitati",
     "Un solo referente per ogni dubbio"
-   ]
+   ],
+   "image": "photos/dettagli/musica_2431_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "cta",
    "eyebrow": "Un solo referente",
    "title": "Iniziamo insieme",
-   "text": "Un unico referente per musica, foto, fiori, wedding website, wedding planner e tanto altro.",
-   "cta": "Raccontateci la vostra giornata."
+   "text": "Un unico referente per musica, foto, fiori, wedding website, intrattenimento e tanto altro.",
+   "cta": "Raccontateci la vostra giornata.",
+   "image": "photos/dettagli/musica_2428_band.jpg",
+   "band_height": 300,
+   "focus": "center"
   }
  ]
 }

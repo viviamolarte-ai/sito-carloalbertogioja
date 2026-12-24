@@ -1,12 +1,12 @@
 {
- "post": "post37_v1",
+ "post": "post37_v2",
  "deco": true,
  "slides": [
   {
-   "type": "text",
+   "type": "cover",
+   "image": "photos/dettagli/al_aperitivo_cover.jpg",
    "eyebrow": "Li conosciamo tutti",
-   "title": "L'invitato che non manca mai",
-   "text": "A ogni matrimonio ce n'è almeno uno. Vediamo se lo riconoscete."
+   "title": "L'invitato che non manca mai"
   },
   {
    "type": "question",
@@ -25,7 +25,10 @@
    "eyebrow": "Intrattenimento",
    "title": "Iniziamo insieme",
    "text": "Musica dal vivo, artisti, caricaturista, balli, animazione per i bambini: la festa la pensiamo sui vostri invitati.",
-   "cta": "Raccontateci chi ci sarà."
+   "cta": "Raccontateci chi ci sarà.",
+   "image": "photos/dettagli/al_strada_band.jpg",
+   "band_height": 300,
+   "focus": "center"
   }
  ]
 }

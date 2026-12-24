@@ -1,10 +1,10 @@
 {
- "post": "post41_v1",
+ "post": "post41_v2",
  "deco": true,
  "slides": [
   {
    "type": "cover",
-   "image": "photos/p08_arco.jpg",
+   "image": "photos/dettagli/av_chiostro_cover.jpg",
    "eyebrow": "Cerimonia all'aperto",
    "title": "E se piove?"
   },
@@ -18,7 +18,10 @@
     "Fiori e allestimenti da spostare",
     "Un riparo per musicisti e strumenti",
     "Ombrelli belli, stanno bene in foto"
-   ]
+   ],
+   "image": "photos/dettagli/av_anelli_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "question",
@@ -37,7 +40,10 @@
    "eyebrow": "Un solo referente",
    "title": "Iniziamo insieme",
    "text": "Se il programma cambia, avvisiamo noi tutti i fornitori.",
-   "cta": "Raccontateci dove vi sposate."
+   "cta": "Raccontateci dove vi sposate.",
+   "image": "photos/dettagli/av_arco_band.jpg",
+   "band_height": 300,
+   "focus": "center"
   }
  ]
 }

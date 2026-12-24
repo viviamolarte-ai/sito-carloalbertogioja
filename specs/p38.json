@@ -1,15 +1,14 @@
 {
- "post": "post38_v3",
+ "post": "post38_v4",
  "deco": true,
  "slides": [
   {
    "type": "photo",
-   "image": "photos/p03_gospel.jpg",
-   "focus": "center 40%",
+   "image": "photos/gospel2026/gospel2026_1.jpg",
    "img_height": 720,
    "eyebrow": "Musica dal vivo",
    "title": "Se cantano tutti",
-   "text": "Un coro gospel, una band e gli invitati che battono le mani."
+   "text": "Quando parte il coro, anche chi non canta mai batte le mani."
   },
   {
    "type": "list",
@@ -21,7 +20,10 @@
     "L'aperitivo, con il trio jazz",
     "Il taglio della torta",
     "Le danze, con la band al completo"
-   ]
+   ],
+   "image": "photos/dettagli/gospel_4_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "question",
@@ -39,8 +41,11 @@
    "type": "cta",
    "eyebrow": "La vostra musica",
    "title": "Iniziamo insieme",
-   "text": "Un unico referente per musica, foto, fiori, wedding website, wedding planner e tanto altro.",
-   "cta": "Raccontateci che musica vi piace."
+   "text": "Un unico referente per musica, foto, fiori, wedding website, intrattenimento e tanto altro.",
+   "cta": "Raccontateci che musica vi piace.",
+   "image": "photos/dettagli/musica_2429_band.jpg",
+   "band_height": 300,
+   "focus": "center"
   }
  ]
 }

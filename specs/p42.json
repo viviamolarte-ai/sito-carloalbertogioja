@@ -1,10 +1,10 @@
 {
- "post": "post42_v1",
+ "post": "post42_v2",
  "deco": true,
  "slides": [
   {
    "type": "cover",
-   "image": "photos/p08_chiesa.jpg",
+   "image": "photos/dettagli/ns_bouquet_cover.jpg",
    "eyebrow": "Fiori e allestimenti",
    "title": "Di che colore è il vostro sì?"
   },
@@ -18,7 +18,10 @@
     "La luce: mattina o sera",
     "L'abito e il suo tono di bianco",
     "Il fiore a cui siete affezionati"
-   ]
+   ],
+   "image": "photos/dettagli/ns_navata_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "question",
@@ -37,7 +40,10 @@
    "eyebrow": "Fiori e allestimenti",
    "title": "Iniziamo insieme",
    "text": "Bouquet, addobbi, arco, centrotavola e tableau: li pensiamo con voi, partendo dal luogo.",
-   "cta": "Raccontateci i vostri colori."
+   "cta": "Raccontateci i vostri colori.",
+   "image": "photos/dettagli/ns_fedi_band.jpg",
+   "band_height": 300,
+   "focus": "center"
   }
  ]
 }

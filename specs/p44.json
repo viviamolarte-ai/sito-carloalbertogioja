@@ -1,12 +1,14 @@
 {
- "post": "post44_v2",
+ "post": "post44_v4",
  "deco": true,
  "slides": [
   {
-   "type": "cover",
-   "image": "photos/originali/fotografi/gianluca_politi/matrimonio_gm/mare.jpg",
+   "type": "photo",
+   "image": "photos/originali/fotografi/gianluca_politi/matrimonio_df/uscita_chiesa.jpg",
+   "img_height": 720,
    "eyebrow": "Il primo passo",
-   "title": "Come si comincia con noi"
+   "title": "Come si comincia con noi",
+   "text": "Con una mail, anche di tre righe."
   },
   {
    "type": "list",
@@ -18,7 +20,10 @@
     "Scegliamo insieme i servizi",
     "Prepariamo la proposta su misura",
     "Un solo referente, fino alla festa"
-   ]
+   ],
+   "image": "photos/dettagli/df_torta_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "question",
@@ -36,8 +41,11 @@
    "type": "cta",
    "eyebrow": "Raccontateci",
    "title": "Iniziamo insieme",
-   "text": "Un unico referente per musica, foto, fiori, wedding website, wedding planner e tanto altro.",
-   "cta": "Bastano il luogo e il periodo."
+   "text": "Un unico referente per musica, foto, fiori, wedding website, intrattenimento e tanto altro.",
+   "cta": "Bastano il luogo e il periodo.",
+   "image": "photos/dettagli/df_tramonto_band.jpg",
+   "band_height": 300,
+   "focus": "center"
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
- "post": "post39_v1",
+ "post": "post39_v2",
  "deco": true,
  "slides": [
   {
-   "type": "text",
+   "type": "cover",
+   "image": "photos/dettagli/ss_bacio_cover.jpg",
    "eyebrow": "La canzone dedica",
-   "title": "Voi le parole, noi la musica",
-   "text": "Raccontateci la vostra storia: ci giochiamo un po' e diventa una canzone."
+   "title": "Voi le parole, noi la musica"
   },
   {
    "type": "list",
@@ -18,7 +18,10 @@
     "La frase che dite sempre",
     "Il viaggio in cui avete perso il treno",
     "Chi dei due ha scritto per primo"
-   ]
+   ],
+   "image": "photos/dettagli/ss_sera_band.jpg",
+   "band_height": 480,
+   "focus": "center"
   },
   {
    "type": "question",
