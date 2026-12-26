@@ -92,7 +92,7 @@ ROWH = 100
 # 1 copertina: le date
 im, d = base(1, 'DOPO LA SOSTA DI NATALE')
 y = title(d, 'LA SERIE A RIPARTE IL 2 GENNAIO: DUE GIORNATE IN SEI GIORNI.', s=TS)
-y = para(d, y + 50, 'Venti partite tra sabato 2 e giovedì 7 gennaio, con un turno infrasettimanale in mezzo.') + 40
+y = para(d, y + 50, 'Venti partite tra sabato 2 e giovedì 7 gennaio: un turno nel fine settimana, l\u2019altro infrasettimanale.') + 40
 for g, dd, sub in (('17ª', 'SAB 2 · DOM 3 GENNAIO', 'cinque partite al giorno'), ('18ª', 'MAR 5 · MER 6 · GIO 7', 'si chiude giovedì sera')):
     d.rounded_rectangle([L, y, RX, y + 130], radius=16, fill=CREAM)
     d.text((L + 30, y + 22), g, font=T(84), fill=NAVY)
