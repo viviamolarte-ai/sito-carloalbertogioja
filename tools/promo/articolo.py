@@ -81,7 +81,9 @@ d.text((L, 236), f"{art['category'].upper()} · {when}", font=K(28), fill=TERRA)
 size = 92
 while True:
     lines = wrap(d, art['title'], S(size), TW)
-    if len(lines) <= 5 or size <= 64: break
+    # il sommario deve finire sopra il bottone (H - 260): altrimenti si riduce ancora il titolo
+    fondo = 300 + len(lines) * int(size * 1.13) + 70 + len(wrap(d, art['summary'], B(40), TW)) * 58
+    if (len(lines) <= 5 and fondo <= H - 290) or size <= 64: break
     size -= 4
 y = 300
 for ln in lines: d.text((L, y), ln, font=S(size), fill=INK); y += int(size * 1.13)
