@@ -7,7 +7,8 @@ Solo Instagram: TikTok e Facebook restano come sono.
 
 Uso:
   python3 tools/promo/sfoglio.py <uscita.mp4> <slide1.jpg> <slide2.jpg> ... \
-      [--musica base.mp3] [--secondi 2.6] [--prima 2.0]
+      [--musica base.mp3] [--secondi auto, 1,1-1,4] [--prima 1.5]
+  (Carlo, 29/12/2026: su Instagram reel di 7-8 secondi al massimo)
 
 - Le slide devono essere le versioni 9:16 (cartelle tiktok/ dell'archivio,
   oppure FORMATO=916 degli script). Se una slide è 4:5 viene centrata su fondo
@@ -41,13 +42,16 @@ def main():
     ap.add_argument('uscita')
     ap.add_argument('slide', nargs='+')
     ap.add_argument('--musica')
-    ap.add_argument('--secondi', type=float, default=2.6)
-    ap.add_argument('--prima', type=float, default=2.0)
+    ap.add_argument('--secondi', type=float, default=None)  # se manca: calcolata per restare sui 7-8 secondi (Carlo, 29/12)
+    ap.add_argument('--prima', type=float, default=1.5)
     a = ap.parse_args()
     if len(a.slide) < 2:
         sys.exit('servono almeno 2 slide')
     tmp = tempfile.mkdtemp()
     try:
+        if a.secondi is None:
+            n = max(len(a.slide) - 1, 1)
+            a.secondi = max(1.1, min(1.4, (7.8 - a.prima - 1.1) / n))
         durate = [a.prima] + [a.secondi] * (len(a.slide) - 1)
         durate[-1] += 0.8  # l'ultima slide («Trovi tutto sul sito») resta un po' di più
         inputs, filtri = [], []
