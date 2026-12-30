@@ -1,5 +1,6 @@
 """Post «L'articolo» (rubrica articoli) dall'articolo del giorno del sito.
-Uso: python3 articolo.py <repo_sito> <slug|latest> <cartella_uscita>
+Uso: [ANTEPRIME=frasi.json] python3 articolo.py <repo_sito> <slug|latest> <cartella_uscita>
+(frasi.json: lista JSON con una frase per capitolo, che spiega cosa si legge; senza, le frasi si prendono dal testo)
 Produce articolo-1..3.jpg (1080x1350) e post.json con i testi per rete.
 Grafica: fondo crema, titoli Source Serif, doppio filetto da testata, retino
 terracotta in basso a destra. Testi presi solo dall'articolo pubblicato.
@@ -28,6 +29,33 @@ art = max(arts, key=lambda a: a['publishedAt']) if slug == 'latest' else next(a 
 dt = datetime.datetime.fromisoformat(art['publishedAt'])
 when = f"{GIORNI[dt.weekday()]} {dt.day} {MESI[dt.month - 1]}".upper()
 heads = [b['text'] for b in art['body'] if b['type'] == 'h2'][:4]
+# Sotto ogni capitolo una frase che dice cosa si legge (Carlo, 30/12: il solo elenco dei titoletti non serve).
+# Si possono scrivere a mano in ANTEPRIME=<file.json> (lista di frasi, una per capitolo, max ~110 caratteri);
+# altrimenti si prende la prima frase del capitolo, accorciata.
+import re as _re0
+def _anteprima_auto(h):
+    """Ripiego: la frase più informativa del capitolo (con nomi o numeri, non un attacco a effetto)."""
+    i = next(k for k, b in enumerate(art['body']) if b['type'] == 'h2' and b['text'] == h)
+    frasi = []
+    for b in art['body'][i + 1:]:
+        if b['type'] == 'h2': break
+        if b['type'] == 'p': frasi += _re0.split(r'(?<=[.!?])\s+', b['text'].strip())
+    def punti(f):
+        p = 0
+        if 50 <= len(f) <= 130: p += 3
+        elif len(f) < 35: p -= 3
+        if _re0.match(r"(Per questo|Ma |E |Eppure|Così|Anche|Poi|Qui|Lì|Questo|Quello|Allora)", f): p -= 3
+        p += min(3, len(_re0.findall(r"(?<!^)(?<![.!?] )\b[A-ZÀ-Ý][a-zà-ÿ]+", f)))
+        p += min(2, len(_re0.findall(r"\d", f)))
+        return p
+    if not frasi: return ''
+    f = max(frasi[:6], key=punti)
+    if len(f) > 120: f = f[:117].rsplit(' ', 1)[0].rstrip(',;:') + '…'
+    return f
+_ant_file = os.environ.get('ANTEPRIME')
+ANT = json.load(open(_ant_file)) if _ant_file and os.path.exists(_ant_file) else [_anteprima_auto(h) for h in heads]
+if not (_ant_file and os.path.exists(_ant_file)):
+    print('NOTA: slide 2 con frasi prese dal testo. Meglio scriverle a mano: ANTEPRIME=file.json con una frase per capitolo (cosa si legge, max ~110 caratteri).')
 LOGO = Image.open(os.path.join(H0, 'logo-navy.png'))
 # Foto in copertina (decisione di Carlo del 30/12/2026): archivio in social/foto del repo calcioallday
 try:
@@ -125,10 +153,15 @@ save(im, f'{out}/articolo-1.jpg')
 im, d = base(2)
 d.text((L, 236), "NELL'ARTICOLO", font=K(28), fill=TERRA)
 y = 300
+HS, BS = (56, 34) if len(heads) <= 3 else (50, 31)
 for i, h in enumerate(heads):
-    d.text((L, y - 6), str(i + 1), font=S(110), fill=TERRA)
+    d.text((L, y - 6), str(i + 1), font=S(110 if len(heads) <= 3 else 96), fill=TERRA)
     yy = y
-    for ln in wrap(d, h, S(56), TW - 110): d.text((L + 110, yy), ln, font=S(56), fill=INK); yy += 66
+    for ln in wrap(d, h, S(HS), TW - 110): d.text((L + 110, yy), ln, font=S(HS), fill=INK); yy += int(HS * 1.18)
+    frase = ANT[i] if i < len(ANT) else ''
+    if frase:
+        yy += 6
+        for ln in wrap(d, frase, B(BS), TW - 110)[:3]: d.text((L + 110, yy), ln, font=B(BS), fill=GREY); yy += int(BS * 1.42)
     y = max(y + 150, yy + 40)   # 150: la cifra non tocca il filetto con i titoletti di una riga
     if i < len(heads) - 1: d.line([(L, y - 24), (W - L, y - 24)], fill=(23, 33, 43, 40), width=2)
 texture(d, y + 20, H - 300); button(d, 'CONTINUA SUL SITO')
