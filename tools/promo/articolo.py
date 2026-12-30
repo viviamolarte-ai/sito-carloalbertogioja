@@ -92,7 +92,11 @@ if foto_post:
         print('ATTENZIONE: foto non generata:', e)
 if FOTO:
     fimg, cred, finfo = FOTO
-    fimg = foto_post.credito_verticale(fimg, cred, colore=(247, 242, 232, 210), size=18)
+    # il credito deve stare intero nella fascia (niente lettere tagliate) e, nel 9:16, a sinistra di x=930
+    from PIL import ImageFont as _IF
+    csz = 18
+    while csz > 12 and _IF.load_default(size=csz).getlength(cred) + 10 > PH - 20: csz -= 1
+    fimg = foto_post.credito_verticale(fimg, cred, x=(925 - (csz + 10)) if VERT else None, colore=(247, 242, 232, 210), size=csz)
     im.paste(fimg, (0, 214)); d = ImageDraw.Draw(im, 'RGBA'); Y0 = 214 + PH - 40
     json.dump(dict(finfo, credito=cred), open(f'{out}/foto.json', 'w'), ensure_ascii=False, indent=1)
 d.text((L, Y0), f"{art['category'].upper()} · {when}", font=K(28), fill=TERRA)
