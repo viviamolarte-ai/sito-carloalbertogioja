@@ -29,6 +29,12 @@ dt = datetime.datetime.fromisoformat(art['publishedAt'])
 when = f"{GIORNI[dt.weekday()]} {dt.day} {MESI[dt.month - 1]}".upper()
 heads = [b['text'] for b in art['body'] if b['type'] == 'h2'][:4]
 LOGO = Image.open(os.path.join(H0, 'logo-navy.png'))
+# Foto in copertina (decisione di Carlo del 30/12/2026): archivio in social/foto del repo calcioallday
+try:
+    sys.path.insert(0, os.path.join(os.path.abspath(repo), '..', 'social', 'foto', 'tools')); import foto_post
+except Exception as e:
+    foto_post = None; print('ATTENZIONE: archivio foto non trovato, copertina senza foto:', e)
+PH = 470   # altezza della fascia con la foto
 
 def wrap(d, text, font, maxw):
     res, cur = [], ''
@@ -77,18 +83,37 @@ def button(d, text):
 
 # 1 copertina
 im, d = base(1)
-d.text((L, 236), f"{art['category'].upper()} · {when}", font=K(28), fill=TERRA)
+Y0 = 236; FOTO = None
+if foto_post:
+    try:
+        gioc, sq = foto_post.soggetti_da_testo(art['title'] + ' ' + art['summary'])
+        FOTO = foto_post.foto_per_post(gioc, sq, W, PH, CREAM, sfumatura=0.6, nota=f"articolo {art['slug']}")
+    except Exception as e:
+        print('ATTENZIONE: foto non generata:', e)
+if FOTO:
+    fimg, cred, finfo = FOTO
+    fimg = foto_post.credito_verticale(fimg, cred, colore=(247, 242, 232, 210), size=18)
+    im.paste(fimg, (0, 214)); d = ImageDraw.Draw(im, 'RGBA'); Y0 = 214 + PH - 40
+    json.dump(dict(finfo, credito=cred), open(f'{out}/foto.json', 'w'), ensure_ascii=False, indent=1)
+d.text((L, Y0), f"{art['category'].upper()} · {when}", font=K(28), fill=TERRA)
 size = 92
 while True:
     lines = wrap(d, art['title'], S(size), TW)
     # il sommario deve finire sopra il bottone (H - 260): altrimenti si riduce ancora il titolo
-    fondo = 300 + len(lines) * int(size * 1.13) + 70 + len(wrap(d, art['summary'], B(40), TW)) * 58
-    if (len(lines) <= 5 and fondo <= H - 290) or size <= 64: break
+    fondo = Y0 + 64 + len(lines) * int(size * 1.13) + 70 + len(wrap(d, art['summary'], B(40), TW)) * 58
+    if (len(lines) <= 5 and fondo <= H - 290) or size <= 56: break
     size -= 4
-y = 300
+y = Y0 + 64
 for ln in lines: d.text((L, y), ln, font=S(size), fill=INK); y += int(size * 1.13)
 y += 30; d.line([(L, y), (L + 120, y)], fill=TERRA, width=6); y += 40
-for ln in wrap(d, art['summary'], B(40), TW): d.text((L, y), ln, font=B(40), fill=GREY); y += 58
+# il sommario non deve mai toccare il bottone: se non entra, si tiene fino all'ultima frase intera che ci sta
+import re as _re
+somm = art['summary']; maxr = max(1, (H - 290 - y) // 58)
+while len(wrap(d, somm, B(40), TW)) > maxr:
+    frasi = _re.split(r'(?<=[.!?])\s+', somm)
+    if len(frasi) > 1: somm = ' '.join(frasi[:-1])
+    else: somm = ' '.join(somm.split()[:-1]) + '…'
+for ln in wrap(d, somm, B(40), TW): d.text((L, y), ln, font=B(40), fill=GREY); y += 58
 texture(d, y + 40, H - 300); button(d, 'LEGGI TUTTO SUL SITO')
 save(im, f'{out}/articolo-1.jpg')
 

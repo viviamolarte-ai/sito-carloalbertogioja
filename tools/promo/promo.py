@@ -157,12 +157,35 @@ worst_ties = sum(1 for r in rows if r['vote'] == worst['vote']) - 1
 
 # ---------- disegno ----------
 LOGO_C = Image.open(os.path.join(HERE, 'logo-cream.png'))
+# Foto (decisione di Carlo del 30/12/2026): archivio in social/foto del repo calcioallday
+try:
+    sys.path.insert(0, os.path.join(os.path.abspath(repo), '..', 'social', 'foto', 'tools')); import foto_post
+except Exception as e:
+    foto_post = None; print('ATTENZIONE: archivio foto non trovato:', e)
+SLUG = {NICE.get(t['name'], t['name']): t['slug'] for t in sa['teams']}
+FOTO_USATE = []
+def foto_fondo(im, r, h_frac=0.62, scurisci=0.62):
+    """Foto del calciatore (o tifosi/stadio/sagoma) nella parte alta, scurita e sfumata nel blu notte, con credito."""
+    if not foto_post: return
+    try:
+        H = im.height; fh = int(H * h_frac)
+        img, cred, info = foto_post.foto_per_post([r['name']], [SLUG.get(r['team'], '')], 1080, fh, NAVY, ruolo=r.get('role'), sfumatura=0.45, nota=f'promo g{rnd}')
+        import numpy as np
+        k = 0.92 if info.get('tipo') == 'sagoma' else scurisci
+        a = np.asarray(img).astype(float); a = a * k + np.array(NAVY, float) * (1 - k)
+        img = Image.fromarray(a.astype('uint8'))
+        img = foto_post.credito_verticale(img, cred, size=18)
+        im.paste(img, (0, 0)); FOTO_USATE.append(dict(info, credito=cred, giocatore=r['name']))
+    except Exception as e:
+        print('ATTENZIONE: foto non generata per', r['name'], e)
 
-def canvas(h=H0, n=None, total=None, url='calcioallday.it/pagelle'):
-    im = Image.new('RGB', (1080, h), NAVY); d = ImageDraw.Draw(im, 'RGBA')
+def canvas(h=H0, n=None, total=None, url='calcioallday.it/pagelle', foto=None):
+    im = Image.new('RGB', (1080, h), NAVY)
+    if foto: foto_fondo(im, foto)
+    d = ImageDraw.Draw(im, 'RGBA')
     # tabellone a punti luminosi (rubrica campionato), più acceso in alto a destra
     import math
-    for gy in range(0, h, 28):
+    for gy in range(0 if not foto else int(h * 0.55), h, 28):
         for gx in range(0, 1080, 28):
             a = int(55 * max(0, 1 - math.hypot(gx - 1080, gy) / 1250)) + 8
             d.ellipse([gx + 11, gy + 11, gx + 17, gy + 17], fill=(69, 213, 165, a))
@@ -215,7 +238,7 @@ def save(im, path):
     im.save(path, quality=92)
 
 # Top 11 – copertina con il campo
-im, d = canvas(n=1, total=5)
+im, d = canvas(n=1, total=5, foto=top1)
 y = title(d, f'SERIE A · {ORD} GIORNATA', ['LA TOP 11', 'CALCIOALLDAY'], size=112, step=102)
 top, bot = y + 26, 1180
 d.rounded_rectangle([L, top, XR, bot], radius=22, fill=GREEN)
@@ -303,14 +326,14 @@ for tid in ([] if VERT else sorted({r['teamId'] for r in rows}, key=lambda t: TM
 # TikTok: migliore e peggiore (solo con FORMATO=916: contenuti 1080x1380 incollati a y=130 su 1080x1920)
 if VERT:
     fr = []
-    im, d = canvas(url='calcioallday.it/pagelle')
+    im, d = canvas(url='calcioallday.it/pagelle', foto=top1)
     yy = title(d, f'SERIE A · {ORD} GIORNATA · VOTI CALCIOALLDAY', ['MIGLIORE', 'E PEGGIORE', 'DELLA GIORNATA'], y=250, size=150, step=140)
     nm = f"{last(top1['name']).upper()} E {last(worst['name']).upper()}"; f = T(90)
     while d.textlength(nm, font=f) > XR - L and f.size > 50: f = T(f.size - 4)
     d.text((L, yy + 40), nm, font=f, fill=MINT)
     fr.append(im)
     for lab, r, col in (('IL MIGLIORE', top1, MINT), ('IL PEGGIORE', worst, TERRA)):
-        im, d = canvas(url='calcioallday.it/pagelle')
+        im, d = canvas(url='calcioallday.it/pagelle', foto=r)
         y = title(d, f"{lab} · {r['team'].upper()}", [r['name'].upper()], y=220, size=130)
         vt = vfmt(r['vote']); fv = T(470 if ',' not in vt else 380)
         d.text((L - 10, y + 10), vt, font=fv, fill=col)
@@ -338,5 +361,5 @@ json.dump(dict(round=rnd, module='-'.join(map(str, MOD)),
                stars=[dict(name=r['name'], team=r['team'], vote=r['vote'], fact=fact(r)) for r in stars],
                best=dict(name=top1['name'], team=top1['team'], vote=top1['vote'], fact=fact(top1)),
                worst=dict(name=worst['name'], team=worst['team'], vote=worst['vote'], ties=worst_ties, fact=fact(worst)),
-               cards=cards), open(f'{out}/dati.json', 'w'), ensure_ascii=False, indent=1)
+               cards=cards, foto=FOTO_USATE), open(f'{out}/dati.json', 'w'), ensure_ascii=False, indent=1)
 print('ok', out)
