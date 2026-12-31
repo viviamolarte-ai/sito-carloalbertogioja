@@ -1,7 +1,6 @@
 {"post": "p58", "style": "immersivo", "slides": [
  {"type": "cover", "image": "photos/strumenti/violino_archetto.jpg", "focus": "center", "eyebrow": "Musica dal vivo", "title": "Da vicino"},
  {"type": "photo", "image": "photos/strumenti/chitarra_mani.jpg", "focus": "center", "eyebrow": "Chitarra", "title": "Le mani sulle corde"},
- {"type": "photo", "image": "photos/strumenti/chitarra_manico.jpg", "focus": "center", "eyebrow": "Chitarra elettrica", "title": "Pronta per il primo ballo"},
- {"type": "photo", "image": "photos/strumenti/violino_ponticello.jpg", "focus": "center", "eyebrow": "Violino", "title": "Archetto e corde"},
- {"type": "cta", "eyebrow": "La musica del vostro sì", "title": "Quale strumento vorreste sentire?", "text": "Archi, chitarra, coro gospel, band jazz o orchestra: la scegliamo insieme.", "cta": "Scrivetecelo nei commenti"}
+ {"type": "photo", "image": "photos/strumenti/organo_mani_ai.jpg", "focus": "center", "eyebrow": "Organo", "title": "In chiesa, prima del sì"},
+ {"type": "cta", "eyebrow": "La musica del vostro sì", "title": "Quale strumento vorreste sentire?", "text": "Archi, chitarra, organo, coro gospel o band jazz: la scegliamo insieme.", "cta": "Scrivetecelo nei commenti"}
 ]}
