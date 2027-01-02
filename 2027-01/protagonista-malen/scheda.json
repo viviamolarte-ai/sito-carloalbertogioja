@@ -1,25 +1,103 @@
 {
- "nome": "Donyell", "cognome": "Malen", "squadra": "roma", "colori": ["#7a1f2b", "#f28c28"],
+ "nome": "Donyell",
+ "cognome": "Malen",
+ "squadra": "roma",
+ "colori": [
+  "#7a1f2b",
+  "#f28c28"
+ ],
  "sottotitolo": "Roma, attaccante. 14 gol in campionato: nessuno in Serie A ne ha segnati di più.",
  "identita": [
-  ["Nato", "19 gennaio 1999 a Wieringen, Paesi Bassi"],
-  ["Ruolo", "Attaccante, centrale o esterno"],
-  ["Nazionale", "Olanda"],
-  ["In Serie A", "Dal gennaio 2026, con la Roma"]
+  [
+   "Nato",
+   "19 gennaio 1999 a Wieringen, Paesi Bassi"
+  ],
+  [
+   "Ruolo",
+   "Attaccante, centrale o esterno"
+  ],
+  [
+   "Nazionale",
+   "Olanda"
+  ],
+  [
+   "In Serie A",
+   "Dal gennaio 2026, con la Roma"
+  ]
  ],
  "viaggio": [
-  ["Giovanili", "Arsenal", "Da ragazzo passa per il vivaio del club inglese"],
-  ["2017-2021", "PSV Eindhoven", "L'esordio tra i professionisti e il titolo olandese"],
-  ["2021-2025", "Borussia Dortmund", "Quattro stagioni tra Bundesliga e Champions League"],
-  ["2025", "Aston Villa", "A gennaio si trasferisce in Premier League"],
-  ["Dal 2026", "Roma", "Arriva in prestito a gennaio, in estate il riscatto"]
+  [
+   "Giovanili",
+   "Arsenal",
+   "Da ragazzo passa per il vivaio del club inglese"
+  ],
+  [
+   "2017-2021",
+   "PSV Eindhoven",
+   "L'esordio tra i professionisti e il titolo olandese"
+  ],
+  [
+   "2021-2025",
+   "Borussia Dortmund",
+   "Quattro stagioni tra Bundesliga e Champions League"
+  ],
+  [
+   "2025",
+   "Aston Villa",
+   "A gennaio si trasferisce in Premier League"
+  ],
+  [
+   "Dal 2026",
+   "Roma",
+   "Arriva in prestito a gennaio, in estate il riscatto"
+  ]
  ],
  "tappe": [
-  ["Campione d'Olanda", "Nella stagione 2017/18 vince l'Eredivisie con il PSV."],
-  ["La doppietta all'Europeo", "2 luglio 2024, ottavi a Monaco: entra nell'intervallo e segna due volte alla Romania. L'Olanda vince 3-0."],
-  ["Subito in gol in Serie A", "18 gennaio 2026, esordio da titolare a Torino: segna al 26' e la Roma vince 2-0."]
+  [
+   "Campione d'Olanda",
+   "Nella stagione 2017/18 vince l'Eredivisie con il PSV."
+  ],
+  [
+   "La doppietta all'Europeo",
+   "2 luglio 2024, ottavi a Monaco: entra nell'intervallo e segna due volte alla Romania. L'Olanda vince 3-0."
+  ],
+  [
+   "Subito in gol in Serie A",
+   "18 gennaio 2026, esordio da titolare a Torino: segna al 26' e la Roma vince 2-0."
+  ]
  ],
- "numeri": [[14, "gol in campionato"], [3, "assist"], [15, "presenze"]],
+ "numeri": [
+  [
+   14,
+   "gol in campionato"
+  ],
+  [
+   3,
+   "assist"
+  ],
+  [
+   15,
+   "presenze"
+  ]
+ ],
  "momento": "Con la Roma ha segnato 14 gol nella scorsa stagione e altri 14 in questa: 28 in Serie A in meno di un anno.",
- "domanda": "Qual è il gol di Malen che ricordi di più?"
+ "domanda": "Chi vuoi come prossimo Protagonista?",
+ "gancio": "28 gol in Serie A in meno di un anno",
+ "foto_viaggio": {
+  "file": "/home/claude/calcioallday/social/foto/archivio/giocatori/donyell-malen-1.jpg",
+  "fuoco": [
+   0.5,
+   0.27
+  ],
+  "credito": "Foto: Sandro Halank / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "foto_momento": {
+  "file": "/home/claude/calcioallday/social/foto/archivio/stadi/stadio-olimpico-1.jpg",
+  "fuoco": [
+   0.5,
+   0.45
+  ],
+  "credito": "Foto: Messapi / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "invito": "Scrivi il nome nei commenti: ogni giovedì un nuovo giocatore."
 }
