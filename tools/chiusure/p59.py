@@ -1,0 +1,17 @@
+src=open('p57.py').read().split('def bb(')[0];exec(src)
+ph=lambda n,g,f='':a(f'inset:0;background:url(/home/claude/gr/c{n}.jpg) center/cover;{f}')+a(f'inset:0;background:{g}')
+cr=a(f'left:0;right:0;bottom:60px;text-align:center;font-size:21px;color:{I};opacity:.85','Foto: Wilfredo Rodríguez, Wikimedia')
+it=lambda t,c=RO:f'<div style="font-family:DI;font-size:46px;line-height:1.3;margin-top:28px;color:{c}">{t}</div>'
+s1=ph(1,'linear-gradient(180deg,rgba(60,28,50,.05) 25%,rgba(60,28,50,.82) 58%,rgba(60,28,50,.97) 100%)','filter:brightness(1.15) saturate(1.15)')+a(f'left:80px;right:60px;bottom:150px;color:{I}','<h1 style="font-size:104px;line-height:1.04">Getting married in Rome, living abroad. Where do you start?</h1>'+it('Vi sposate a Roma, ma vivete in un altro Paese. Da dove si comincia?'))+cr+foot(I,'Swipe →')
+s2=ph(2,'linear-gradient(180deg,rgba(60,28,50,0) 30%,rgba(60,28,50,.8) 62%,rgba(60,28,50,.97) 100%)','filter:brightness(1.35)')+a(f'left:80px;right:60px;bottom:150px;color:{I}','<h1 style="font-size:94px;line-height:1.05">Where can you really say yes? And where only take photos?</h1>'+it('Dove ci si sposa davvero, e dove solo le foto?'))+cr+foot(I,'2 / 4')
+s3=a('inset:0;background:#241b45')+ph(3,'linear-gradient(180deg,rgba(60,28,50,.9) 0%,rgba(60,28,50,.62) 34%,rgba(60,28,50,0) 52%,rgba(60,28,50,0) 76%,rgba(60,28,50,.92) 95%)','filter:brightness(1.15);top:190px;bottom:-190px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 220px)')+a(f'left:80px;right:60px;top:80px;color:{I}','<h1 style="font-size:106px;line-height:1.04">One place at a time, and someone to ask</h1>'+it('Un luogo alla volta, e qualcuno a cui chiedere.'))+cr+foot(I,'3 / 4')
+import random;random.seed(4)
+x=0;b=''
+while x<560:
+  w=random.choice([4,4,7,11]);b+=f'<rect x="{x}" width="{w}" height="110" fill="{K}"/>';x+=w+random.choice([5,7,10])
+tag=f'''<svg style="position:static" width="1080" height="830"><path d="M540 -10C500 60 590 90 540 168" fill="none" stroke="{GO}" stroke-width="12" stroke-linecap="round"/>
+<g transform="rotate(-3 540 430)"><path d="M290 110H790L870 190V760Q870 786 844 786H236Q210 786 210 760V190Z" fill="{I}"/><circle cx="540" cy="172" r="27" fill="{P}"/><circle cx="540" cy="172" r="27" fill="none" stroke="{GO}" stroke-width="8"/></g></svg>'''
+s4=a(f'inset:0;background:{P}')+a('left:0;top:0;filter:drop-shadow(0 22px 34px rgba(0,0,0,.35))',tag)+a(f'left:210px;width:660px;top:225px;transform:rotate(-3deg);text-align:center;color:{P}',f'<div style="font-size:30px;letter-spacing:.2em">DESTINATION</div><div style="font-family:D;font-weight:600;font-size:150px;line-height:1.05">Rome</div><div style="border-top:3px dashed {GO};margin:20px 50px 26px"></div><div style="font-size:42px;font-weight:700;line-height:1.22;color:{K}"><span style="white-space:nowrap">Rome Destination Weddings</span><br>· Tips &amp; Ideas</div><div style="font-size:31px;margin:14px 0 22px">Facebook group, in English</div><svg style="position:static" width="560" height="92">{b}</svg>')+a(f'left:80px;right:60px;top:850px;color:{I}',f'<h1 style="font-size:98px;line-height:1.05">Friends abroad? Send them this.</h1><div style="font-family:DI;font-size:45px;line-height:1.3;margin-top:22px;color:{RO}">Avete amici o parenti all’estero che sognano Roma? Girateglielo.</div>')+foot(I,'4 / 4')
+open('p59r.py','w')
+tail='R='+open('p57.py').read().split("\nR=",1)[1].replace('post57_v3','post59_v1').replace('Post invitati','Post gruppo Roma')
+exec(tail)
